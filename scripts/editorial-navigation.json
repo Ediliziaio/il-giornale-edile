@@ -137,7 +137,16 @@
       ],
       "aliases": [
         "Materiali & Tecnologie"
-      ]
+      ],
+      "preparation": {
+        "title": "Dal materiale al progetto: prepara una scheda di confronto",
+        "questions": [
+          "Stai valutando un componente dell’edificio o uno strumento di lavoro? Separa la scelta dell’isolante o della struttura dalla scelta del software che gestisce le informazioni.",
+          "Quali dati descrivono la proposta? Per un materiale raccogli impiego e documenti della soluzione offerta; per uno strumento digitale annota flussi, formati e responsabilità.",
+          "Che cosa manca per decidere? Elenca i punti da chiarire con progettista, fornitore o referente del processo e collega ogni domanda alla relativa offerta."
+        ],
+        "result": "Una scheda con obiettivo, soluzione proposta, documenti disponibili e verifiche aperte rende più utile il confronto. Usa i percorsi qui sotto per approfondire prima i componenti dell’edificio, poi gli strumenti e i processi che li accompagnano."
+      }
     },
     {
       "path": "/categoria/mercato-immobiliare.html",
@@ -166,7 +175,16 @@
       ],
       "aliases": [
         "Mercato & Immobiliare"
-      ]
+      ],
+      "preparation": {
+        "title": "Preparare il budget di un’operazione immobiliare",
+        "questions": [
+          "A quale immobile si riferisce il confronto? Annota zona, superficie, condizioni e utilizzo previsto, evitando di applicare una media nazionale direttamente al singolo caso.",
+          "Quali spese stai confrontando? Tieni separate acquisizione, lavori, prestazioni professionali e altre voci pertinenti all’operazione, indicando quali sono già documentate.",
+          "Quali ipotesi fanno cambiare il risultato? Distingui prezzo richiesto, prezzo ipotizzato, costo preventivato e tempi attesi. Registra la fonte e la data di ciascun dato."
+        ],
+        "result": "Costruisci un quadro con dati verificati, offerte ricevute e ipotesi ancora da confermare. Le guide sul mercato forniscono contesto; quelle sui lavori aiutano a definire il perimetro del budget. Una previsione resta legata alle sue ipotesi, non è un prezzo garantito."
+      }
     },
     {
       "path": "/categoria/serramenti-infissi.html",
@@ -195,7 +213,16 @@
       "aliases": [
         "Serramenti & Infissi",
         "Serramenti e Infissi"
-      ]
+      ],
+      "preparation": {
+        "title": "Prima di confrontare due preventivi di finestre",
+        "questions": [
+          "Le offerte riguardano le stesse aperture? Prepara un elenco per stanza con quantità, dimensioni orientative e tipo di apertura desiderato; il rilievo definirà i dati per l’ordine.",
+          "La configurazione del prodotto è descritta? Affianca materiale, vetro, accessori e documenti della soluzione proposta, distinguendo ciò che è compreso da ciò che è opzionale.",
+          "Il lavoro di sostituzione ha lo stesso perimetro? Chiarisci rimozione, posa, eventuali opere sui vani, finiture e gestione dei locali durante l’intervento."
+        ],
+        "result": "Assegna un riferimento a ogni apertura e usa lo stesso elenco nel confronto delle proposte. I percorsi sui materiali e sui vetri aiutano a leggere il prodotto; le guide su posa e condominio completano la preparazione del lavoro."
+      }
     }
   ],
   "contexts": [

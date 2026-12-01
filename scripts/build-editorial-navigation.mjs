@@ -123,6 +123,9 @@ for (const hub of config.hubs) {
   if (!page) throw new Error(`Missing category: ${hub.path}`);
   const members = articles.filter(a => a.hub.path === hub.path);
   let content = `<section class="${config.kind === 'cardine' ? 'widget' : 'cat-guide article-body'}" aria-labelledby="percorso-lettura">\n<h2${config.kind === 'cardine' ? ' class="w-title"' : ''} id="percorso-lettura">Da dove iniziare</h2>\n<p>${esc(hub.intro)}</p>\n`;
+  if (hub.preparation) {
+    content += `<h3>${esc(hub.preparation.title)}</h3>\n<ul>\n${hub.preparation.questions.map(question => `<li>${esc(question)}</li>`).join('\n')}\n</ul>\n<p>${esc(hub.preparation.result)}</p>\n`;
+  }
   for (const route of hub.routes) content += `<h3>${esc(route.title)}</h3>\n<p>${esc(route.description)} ${route.links.map(path => anchor(path)).join(' · ')}.</p>\n`;
   const outsideManaged = page.html.replace(/<!-- editorial-reading-paths:start -->[\s\S]*?<!-- editorial-reading-paths:end -->/g, '');
   const visible = linkedPaths(outsideManaged, page.canonical);
