@@ -71,14 +71,7 @@ Tabelle comparative filtrabili e ordinabili, con dati redazionali su prezzi e ca
 
 ## Redazione
 
-Ogni articolo e firmato e attribuito a un autore con pagina dedicata:
-
-- [Marco Lombardi](https://www.ilgiornaleedile.it/autore/marco-lombardi.html): bonus fiscali, agevolazioni e fiscalita delle ristrutturazioni.
-- [Luca Brambilla](https://www.ilgiornaleedile.it/autore/luca-brambilla.html): materiali, tecnologie di cantiere e BIM.
-- [Chiara Vitale](https://www.ilgiornaleedile.it/autore/chiara-vitale.html): mercato immobiliare, efficienza energetica e serramenti.
-- [Giulia Santi](https://www.ilgiornaleedile.it/autore/giulia-santi.html): normativa tecnica, certificazioni e selezioni di prodotto.
-- [Paolo Zanardi](https://www.ilgiornaleedile.it/autore/paolo-zanardi.html): cantieri, sicurezza, appalti e grandi opere.
-- [Stefano Guidotti](https://www.ilgiornaleedile.it/autore/stefano-guidotti.html): ristrutturazioni, imprese e mercato immobiliare.
+Gli articoli sono firmati dalla Redazione di Il Giornale Edile ([chi siamo](https://www.ilgiornaleedile.it/chi-siamo.html)). Aree seguite: bonus fiscali e agevolazioni; materiali, cantiere e BIM; energia, efficienza e serramenti; imprese e mercato immobiliare; normativa tecnica, sicurezza e appalti.
 
 ## Informazioni editoriali
 

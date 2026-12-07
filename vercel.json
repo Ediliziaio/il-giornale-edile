@@ -63,22 +63,22 @@
     },
     {
       "source": "/autore/sara-colombo.html",
-      "destination": "/autore/chiara-vitale.html",
+      "destination": "/chi-siamo.html",
       "permanent": true
     },
     {
       "source": "/autore/giulia-marchetti.html",
-      "destination": "/autore/stefano-guidotti.html",
+      "destination": "/chi-siamo.html",
       "permanent": true
     },
     {
       "source": "/autore/marco-ferreri.html",
-      "destination": "/autore/marco-lombardi.html",
+      "destination": "/chi-siamo.html",
       "permanent": true
     },
     {
       "source": "/autore/paolo-riva.html",
-      "destination": "/autore/paolo-zanardi.html",
+      "destination": "/chi-siamo.html",
       "permanent": true
     },
     {
@@ -189,6 +189,76 @@
     {
       "source": "/articoli/top-5-fornitori-pannelli-solari",
       "destination": "https://www.rassegnaedile.it/efficienza-energetica/migliori-marche-pannelli-solari/",
+      "permanent": true
+    },
+    {
+      "source": "/autore/marco-lombardi.html",
+      "destination": "/chi-siamo.html",
+      "permanent": true
+    },
+    {
+      "source": "/autore/marco-lombardi",
+      "destination": "/chi-siamo.html",
+      "permanent": true
+    },
+    {
+      "source": "/autore/luca-brambilla.html",
+      "destination": "/chi-siamo.html",
+      "permanent": true
+    },
+    {
+      "source": "/autore/luca-brambilla",
+      "destination": "/chi-siamo.html",
+      "permanent": true
+    },
+    {
+      "source": "/autore/giulia-santi.html",
+      "destination": "/chi-siamo.html",
+      "permanent": true
+    },
+    {
+      "source": "/autore/giulia-santi",
+      "destination": "/chi-siamo.html",
+      "permanent": true
+    },
+    {
+      "source": "/autore/paolo-zanardi.html",
+      "destination": "/chi-siamo.html",
+      "permanent": true
+    },
+    {
+      "source": "/autore/paolo-zanardi",
+      "destination": "/chi-siamo.html",
+      "permanent": true
+    },
+    {
+      "source": "/autore/chiara-vitale.html",
+      "destination": "/chi-siamo.html",
+      "permanent": true
+    },
+    {
+      "source": "/autore/chiara-vitale",
+      "destination": "/chi-siamo.html",
+      "permanent": true
+    },
+    {
+      "source": "/autore/stefano-guidotti.html",
+      "destination": "/chi-siamo.html",
+      "permanent": true
+    },
+    {
+      "source": "/autore/stefano-guidotti",
+      "destination": "/chi-siamo.html",
+      "permanent": true
+    },
+    {
+      "source": "/autore",
+      "destination": "/chi-siamo.html",
+      "permanent": true
+    },
+    {
+      "source": "/autore/",
+      "destination": "/chi-siamo.html",
       "permanent": true
     }
   ],
