@@ -88,7 +88,6 @@
           "title": "Organizzare il cantiere",
           "description": "Collega il quadro sulla sicurezza ai temi delle lavorazioni e della stima delle voci.",
           "links": [
-            "/articoli/sicurezza-cantiere-dlgs-81-novita.html",
             "/articoli/ponteggi-norme-sicurezza.html",
             "/articoli/prezzario-regionale-lavori-edili-guida.html"
           ]
@@ -115,7 +114,6 @@
           "title": "Confrontare i materiali del progetto",
           "description": "Parti dall’elemento interessato e prepara un confronto delle soluzioni disponibili.",
           "links": [
-            "/articoli/cappotto-termico-materiali-confronto.html",
             "/articoli/isolamento-interno-pareti-guida.html",
             "/articoli/edilizia-legno-xlam.html",
             "/articoli/cemento-sostenibile-materiali.html"
@@ -164,7 +162,6 @@
           "links": [
             "/articoli/mercato-immobiliare-2026-prezzi.html",
             "/articoli/mutui-green-casa-efficiente.html",
-            "/articoli/rigenerazione-urbana-progetti-2026.html",
             "/articoli/top-5-imprese-costruzione-italia.html"
           ]
         }
@@ -191,7 +188,6 @@
           "title": "Definire la finestra e la configurazione",
           "description": "Confronta i materiali, i dati del vetro e il movimento delle ante rispetto all’uso dei locali.",
           "links": [
-            "/articoli/infissi-pvc-alluminio-legno-confronto.html",
             "/articoli/vetri-basso-emissivi-selettivi-guida.html",
             "/articoli/apertura-finestre-ingombri-arredi-disegni.html"
           ]
@@ -242,31 +238,10 @@
       "parts": [
         "Per passare dal quadro del progetto all’organizzazione delle lavorazioni, consulta ",
         {
-          "path": "/articoli/sicurezza-cantiere-dlgs-81-novita.html",
-          "label": "la guida alla sicurezza in cantiere"
-        },
-        " e ",
-        {
           "path": "/articoli/ponteggi-norme-sicurezza.html",
           "label": "l’approfondimento sui ponteggi"
         },
-        ". Le due guide aiutano a preparare domande su aspetti del cantiere distinti dalle verifiche delle strutture."
-      ]
-    },
-    {
-      "path": "/articoli/infissi-pvc-alluminio-legno-confronto.html",
-      "parts": [
-        "Se le aperture si trovano in un edificio condominiale, affianca il confronto dei materiali alla guida ",
-        {
-          "path": "/articoli/sostituzione-infissi-condominio-iter.html",
-          "label": "sulla sostituzione degli infissi in condominio"
-        },
-        ". Per verificare l’uso delle ante nei locali, puoi preparare la scheda proposta in ",
-        {
-          "path": "/articoli/apertura-finestre-ingombri-arredi-disegni.html",
-          "label": "Aperture delle finestre: ingombri e arredi"
-        },
-        "."
+        ": aiuta a preparare domande sul cantiere distinte dalle verifiche delle strutture."
       ]
     },
     {

@@ -140,6 +140,56 @@
       "source": "/articoli/top-5-pompe-di-calore",
       "destination": "https://www.mediaedile.it/impianti/top-10-pompe-di-calore-2026",
       "permanent": true
+    },
+    {
+      "source": "/articoli/infissi-pvc-alluminio-legno-confronto.html",
+      "destination": "https://www.rassegnaedile.it/serramenti-infissi/serramenti-pvc-alluminio-legno-confronto/",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/sicurezza-cantiere-dlgs-81-novita.html",
+      "destination": "https://www.rassegnaedile.it/normative/sicurezza-cantiere-dlgs-81-guida/",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/rigenerazione-urbana-progetti-2026.html",
+      "destination": "https://www.edilizia24ore.it/articolo/news-rigenerazione-urbana-progetti-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/cappotto-termico-materiali-confronto.html",
+      "destination": "https://www.rassegnaedile.it/efficienza-energetica/cappotto-termico-esterno-guida/",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/top-5-fornitori-pannelli-solari.html",
+      "destination": "https://www.rassegnaedile.it/efficienza-energetica/migliori-marche-pannelli-solari/",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/infissi-pvc-alluminio-legno-confronto",
+      "destination": "https://www.rassegnaedile.it/serramenti-infissi/serramenti-pvc-alluminio-legno-confronto/",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/sicurezza-cantiere-dlgs-81-novita",
+      "destination": "https://www.rassegnaedile.it/normative/sicurezza-cantiere-dlgs-81-guida/",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/rigenerazione-urbana-progetti-2026",
+      "destination": "https://www.edilizia24ore.it/articolo/news-rigenerazione-urbana-progetti-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/cappotto-termico-materiali-confronto",
+      "destination": "https://www.rassegnaedile.it/efficienza-energetica/cappotto-termico-esterno-guida/",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/top-5-fornitori-pannelli-solari",
+      "destination": "https://www.rassegnaedile.it/efficienza-energetica/migliori-marche-pannelli-solari/",
+      "permanent": true
     }
   ],
   "headers": [
