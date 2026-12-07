@@ -80,6 +80,66 @@
       "source": "/autore/paolo-riva.html",
       "destination": "/autore/paolo-zanardi.html",
       "permanent": true
+    },
+    {
+      "source": "/articoli/top-5-produttori-serramenti.html",
+      "destination": "https://www.mediaedile.it/materiali-prodotti/top-10-produttori-serramenti-italia",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/direttiva-case-green-cosa-cambia.html",
+      "destination": "https://www.rassegnaedile.it/normative/direttiva-case-green-cosa-cambia/",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/ristrutturazione-chiavi-in-mano.html",
+      "destination": "https://www.rassegnaedile.it/ristrutturazioni/ristrutturazione-chiavi-in-mano-guida/",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/pannelli-solari-fotovoltaico-guida.html",
+      "destination": "https://www.rassegnaedile.it/efficienza-energetica/pannelli-solari-fotovoltaico-guida-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/conto-termico-3-guida.html",
+      "destination": "https://www.edilizia24ore.it/articolo/news-conto-termico-3-0-incentivi-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/top-5-pompe-di-calore.html",
+      "destination": "https://www.mediaedile.it/impianti/top-10-pompe-di-calore-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/top-5-produttori-serramenti",
+      "destination": "https://www.mediaedile.it/materiali-prodotti/top-10-produttori-serramenti-italia",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/direttiva-case-green-cosa-cambia",
+      "destination": "https://www.rassegnaedile.it/normative/direttiva-case-green-cosa-cambia/",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/ristrutturazione-chiavi-in-mano",
+      "destination": "https://www.rassegnaedile.it/ristrutturazioni/ristrutturazione-chiavi-in-mano-guida/",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/pannelli-solari-fotovoltaico-guida",
+      "destination": "https://www.rassegnaedile.it/efficienza-energetica/pannelli-solari-fotovoltaico-guida-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/conto-termico-3-guida",
+      "destination": "https://www.edilizia24ore.it/articolo/news-conto-termico-3-0-incentivi-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articoli/top-5-pompe-di-calore",
+      "destination": "https://www.mediaedile.it/impianti/top-10-pompe-di-calore-2026",
+      "permanent": true
     }
   ],
   "headers": [

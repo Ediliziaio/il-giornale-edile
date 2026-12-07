@@ -14,8 +14,7 @@
           "description": "Scegli il riferimento pertinente e prepara i documenti del caso prima del confronto economico.",
           "links": [
             "/articoli/bonus-ristrutturazione-2026-guida-completa.html",
-            "/articoli/ecobonus-65-guida.html",
-            "/articoli/conto-termico-3-guida.html"
+            "/articoli/ecobonus-65-guida.html"
           ]
         },
         {
@@ -41,7 +40,6 @@
           "title": "Preparare il confronto delle offerte",
           "description": "Parti dal quadro dell’impianto, poi distingui le grandezze e le voci che trovi nelle proposte.",
           "links": [
-            "/articoli/pannelli-solari-fotovoltaico-guida.html",
             "/articoli/fotovoltaico-costi-permessi-2026.html",
             "/articoli/fotovoltaico-kw-kwh-confrontare-offerte.html"
           ]
@@ -100,7 +98,6 @@
           "description": "Le letture seguenti inquadrano percorsi e programmi differenti da approfondire secondo il progetto.",
           "links": [
             "/articoli/codice-appalti-dlgs-36-2023.html",
-            "/articoli/direttiva-case-green-cosa-cambia.html",
             "/articoli/edilizia-scolastica-pnrr-cantieri.html"
           ]
         }
@@ -158,7 +155,6 @@
           "description": "Affianca il confronto dei costi alla descrizione dell’intervento e delle attività comprese.",
           "links": [
             "/articoli/costo-ristrutturazione-al-mq-2026.html",
-            "/articoli/ristrutturazione-chiavi-in-mano.html",
             "/articoli/costruire-casa-prefabbricata-costi.html"
           ]
         },
@@ -205,8 +201,7 @@
           "description": "Collega le informazioni del prodotto alle domande sulla posa e, quando pertinente, al quadro del condominio.",
           "links": [
             "/articoli/posa-in-opera-infissi-guida.html",
-            "/articoli/sostituzione-infissi-condominio-iter.html",
-            "/articoli/top-5-produttori-serramenti.html"
+            "/articoli/sostituzione-infissi-condominio-iter.html"
           ]
         }
       ],
@@ -256,22 +251,6 @@
           "label": "l’approfondimento sui ponteggi"
         },
         ". Le due guide aiutano a preparare domande su aspetti del cantiere distinti dalle verifiche delle strutture."
-      ]
-    },
-    {
-      "path": "/articoli/pannelli-solari-fotovoltaico-guida.html",
-      "parts": [
-        "Se il confronto delle offerte richiede di approfondire il tipo di modulo, prosegui con ",
-        {
-          "path": "/articoli/pannelli-fotovoltaici-tecnologie-topcon-hjt.html",
-          "label": "il confronto fra tecnologie dei pannelli"
-        },
-        ". Per leggere correttamente potenza e produzione dichiarate, usa anche ",
-        {
-          "path": "/articoli/fotovoltaico-kw-kwh-confrontare-offerte.html",
-          "label": "la guida a kW e kWh nelle offerte fotovoltaiche"
-        },
-        "."
       ]
     },
     {
