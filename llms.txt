@@ -25,6 +25,7 @@ Lingua: italiano (it-IT). Editore: Domus Group S.r.l.
 
 ## Ultimi articoli
 
+- [La scatola nera della gru a Firenze: verifiche, gruisti e interferenze](https://www.ilgiornaleedile.it/articoli/gru-torre-firenze-scatola-nera-verifiche.html): esame della gru Potain al cantiere Foster, con verifiche INAIL e ASL, abilitazione dei gruisti e interferenze nel D.Lgs. 81/2008.
 - [Due cantieri a Milano in due giorni: che cosa controllare prima di un lavoro in quota](https://www.ilgiornaleedile.it/articoli/cadute-cantiere-milano-lavori-quota.html): caduta a Citywave e feriti a piazza Firenze, con i controlli del D.Lgs 81/2008 su quota, PiMUS e patente a crediti.
 - [Fotovoltaico che non produce: di chi è la colpa](https://www.ilgiornaleedile.it/articoli/fotovoltaico-non-produce-responsabilita.html): Quando il fotovoltaico non produce: responsabilità di installatore, progettista e fornitore, garanzie di rendimento e difetti di progetto.
 - [Vendere fotovoltaico alle aziende: chi decide davvero](https://www.ilgiornaleedile.it/articoli/vendere-fotovoltaico-aziende-chi-decide.html): Fotovoltaico industriale e CER: energy manager, CFO o titolare? Chi decide l’acquisto in azienda e con quali canali lo si raggiunge davvero.
