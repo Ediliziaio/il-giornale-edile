@@ -74,6 +74,7 @@ Gli articoli sono firmati dalla Redazione di Il Giornale Edile ([chi siamo](http
 
 - [Chi siamo e la redazione](https://www.ilgiornaleedile.it/chi-siamo.html): la testata, le scelte editoriali e gli autori.
 - [Contatti](https://www.ilgiornaleedile.it/contatti.html): come scrivere alla redazione.
+- [Diventa autore](https://www.ilgiornaleedile.it/diventa-autore.html): candidature per scrivere sulla testata.
 - [Pubblicità](https://www.ilgiornaleedile.it/pubblicita.html): formati e contatti commerciali.
 - [Note legali](https://www.ilgiornaleedile.it/note-legali.html): dati della testata e responsabilità editoriale.
 - [Privacy policy](https://www.ilgiornaleedile.it/privacy.html): trattamento dei dati personali.
