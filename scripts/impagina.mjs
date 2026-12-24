@@ -237,6 +237,9 @@ function comparatori(pre) {
 function creaHome(html, p) {
   const main = trova(html, /<main\b/), ads = annunci(html), schede = leggiSchede(main);
   for (const s of dati.homeSempre) if (!schede.has(s) && articoli.has(s)) aggiungi(schede, s, { href: `articoli/${s}.html` });
+  // Un articolo appena uscito entra in prima pagina anche se nessuno ne ha scritto la scheda.
+  const ultima = perData(schede.values())[0]?.a.pubblicato || '';
+  for (const [s, a] of articoli) if (!schede.has(s) && a.pubblicato >= ultima) aggiungi(schede, s, { href: `articoli/${s}.html` });
   const tutte = perData(schede.values()), usate = new Set();
   const prendi = (l, n = Infinity) => { const r = l.filter(c => !usate.has(c.slug)).slice(0, n); r.forEach(c => usate.add(c.slug)); return r; };
   const campo = tutte.filter(c => tema(c.a));
