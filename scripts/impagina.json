@@ -1,0 +1,42 @@
+{
+  "nota": "Dati di impaginazione letti da scripts/impagina.mjs. copertineConTitolo: foto con il titolo stampato dentro, che negli elenchi non si mostrano (il titolo si leggerebbe due volte). Una foto nuova parte visibile.",
+  "copertineConTitolo": [
+    "/assets/covers/",
+    "/editorial-assets/apertura-finestre-ingombri-arredi-disegni",
+    "/editorial-assets/cadute-cantiere-milano-lavori-quota",
+    "/editorial-assets/fotovoltaico-kw-kwh-confrontare-offerte",
+    "/editorial-assets/gru-torre-firenze-scatola-nera-verifiche",
+    "/editorial-assets/inail-50-milioni-formazione-sicurezza",
+    "/editorial-assets/infortuni-edilizia-inail-ottobre-ispettori-inl",
+    "/editorial-assets/patente-crediti-nota-inl-2469",
+    "/editorial-assets/pompe-calore-confrontare-scop-mandata"
+  ],
+  "temi": [
+    { "nome": "Comunità energetiche", "slug": "^cer-|comunita-energetiche|chi-decide" },
+    { "nome": "Accumulo", "slug": "batteri|^accumulo|blackout" },
+    { "nome": "Fotovoltaico", "slug": "fotovoltaic|^pannelli" }
+  ],
+  "etichette": {
+    "Energia & Rinnovabili": "Energia",
+    "Normative & Cantieri": "Normative",
+    "Materiali & Tecnologie": "Materiali",
+    "Serramenti & Infissi": "Infissi",
+    "Mercato & Immobiliare": "Mercato",
+    "Bonus & Fisco": "Bonus e fisco"
+  },
+  "homeSempre": [
+    "bonus-ristrutturazione-2026-guida-completa",
+    "mercato-immobiliare-2026-prezzi",
+    "top-5-imprese-costruzione-italia",
+    "batteria-fotovoltaico-dimensionamento-consumi-serali",
+    "comunita-energetiche-cer-guida",
+    "pompe-calore-confrontare-scop-mandata",
+    "riscaldamento-a-pavimento-pro-contro"
+  ],
+  "homeGuide": ["top-5-software-bim", "top-5-imprese-costruzione-italia", "bonus-mobili-2026-guida"],
+  "homeDaConsultare": [
+    ["fotovoltaico-costi-permessi-2026", "Fotovoltaico sul tetto: costi, permessi e iter"],
+    ["fotovoltaico-kw-kwh-confrontare-offerte", "kW, kWh e dati da confrontare nelle offerte"]
+  ],
+  "comparatoriInEvidenza": ["batterie-accumulo", "pannelli-fotovoltaici", "pompe-di-calore", "riscaldamento"]
+}

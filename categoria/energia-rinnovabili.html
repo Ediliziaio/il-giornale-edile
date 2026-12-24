@@ -15,14 +15,11 @@
 <meta content="https://www.ilgiornaleedile.it/categoria/energia-rinnovabili.html" property="og:url"/>
 <meta content="https://www.ilgiornaleedile.it/assets/cover-home.webp" property="og:image"/>
 <meta content="it_IT" property="og:locale"/>
-<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../assets/favicon-sole.svg" rel="icon" type="image/svg+xml"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link href="/site.webmanifest" rel="manifest"/>
-<meta content="#C8102E" name="theme-color"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link as="style" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&amp;display=swap" rel="preload"/>
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<meta content="#0C2145" name="theme-color"/>
+<link rel="preload" href="/assets/fonts/encode-sans-latin-wdth-5.3.1.woff2" as="font" type="font/woff2" crossorigin>
 <link href="../css/style.css" rel="stylesheet"/>
 <link href="../css/comparatore.css" rel="stylesheet"/>
 <script type="application/ld+json">
@@ -297,54 +294,375 @@
 </head>
 <body>
 <a class="skip-link" href="#contenuto">Salta al contenuto</a>
-<div class="topbar"><div class="container">
+<div class="topbar">
+<div class="container">
 <span class="tb-date" data-tb-date=""></span>
 <nav aria-label="Link utili" class="tb-links">
-<a href="../chi-siamo.html">Chi siamo</a><a href="../diventa-autore.html">Diventa autore</a><a href="../contatti.html">Contatti</a>
-<a href="../pubblicita.html">Pubblicità</a><a href="../feed.xml">RSS</a>
+<a href="../chi-siamo.html">Chi siamo</a>
+<a href="../diventa-autore.html">Diventa autore</a>
+<a href="../contatti.html">Contatti</a>
+<a href="../pubblicita.html">Pubblicità</a>
+<a href="../feed.xml">RSS</a>
 </nav>
-</div></div>
-
-<header class="masthead"><div class="container">
-<a aria-label="Il Giornale Edile - Home" class="logo" href="../index.html">
-<img alt="Il Giornale Edile" height="44" src="../assets/logo.webp" width="460"/></a>
-<div class="mh-right">
-<p class="mh-tagline">La testata di riferimento per imprese, professionisti e committenti dell'edilizia italiana.</p>
-<a class="btn" href="../index.html#newsletter">Iscriviti gratis</a>
 </div>
-</div></header>
-<nav aria-label="Navigazione principale" class="mainnav"><div class="container"><ul>
+</div>
+<header class="masthead">
+<div class="container">
+<a aria-label="Il Giornale Edile - Home" class="logo" href="../index.html">Il Giornale Edile</a>
+<p class="mh-tagline">Fotovoltaico, accumulo e comunità energetiche</p>
+<div class="mh-right">
+<a class="btn" href="../index.html#newsletter">Iscriviti gratis</a>
+<a class="lente" href="../cerca.html" aria-label="Cerca nel sito"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a>
+</div>
+</div>
+</header>
+<nav aria-label="Navigazione principale" class="mainnav">
+<div class="container">
+<ul>
 <li><a href="../index.html">Home</a></li>
-<li><a href="../categoria/bonus-fiscali.html">Bonus &amp; Fisco</a></li>
 <li><a aria-current="page" href="../categoria/energia-rinnovabili.html">Energia</a></li>
+<li><a href="../guide.html">Guide &amp; Top 5</a></li>
+<li><a href="../comparatore/index.html">Comparatore</a></li>
+<li><a href="../categoria/bonus-fiscali.html">Bonus &amp; Fisco</a></li>
 <li><a href="../categoria/normative-cantieri.html">Normative</a></li>
 <li><a href="../categoria/materiali-tecnologie.html">Materiali &amp; Tech</a></li>
 <li><a href="../categoria/serramenti-infissi.html">Infissi</a></li>
 <li><a href="../categoria/mercato-immobiliare.html">Mercato</a></li>
-<li><a href="../guide.html">Guide &amp; Top 5</a></li>
-<li><a href="../comparatore/index.html">Comparatore</a></li>
-</ul></div></nav>
-<div class="container"> <div aria-label="Spazio pubblicitario" class="ad-slot ad-leaderboard has-ad" data-ad-slot="leaderboard-top" role="complementary"><span class="ad-tag">Pubblicità</span><a class="ad-link" href="https://www.ediliziaincloud.com/?utm_source=ilgiornaleedile&amp;utm_medium=banner&amp;utm_campaign=ediliziaincloud&amp;utm_content=leaderboard-top" rel="sponsored noopener" target="_blank"><img alt="EdiliziaInCloud — il gestionale con AI per imprese edili: margini di cantiere, fatturazione e CRM. Prova gratuita di 31 giorni" decoding="async" height="180" loading="lazy" src="../assets/ads/eic-leaderboard.webp" width="1940"/></a></div></div>
-<main class="container" id="contenuto">
-<nav aria-label="Percorso di navigazione" class="breadcrumbs" style="margin-top:18px">
+</ul>
+<form class="cerca-menu" action="/cerca.html" method="get"><label class="sr-only" for="q-menu">Cerca nel sito</label><input id="q-menu" name="q" type="search" placeholder="Cerca nel sito" autocomplete="off"><button type="submit" aria-label="Avvia la ricerca"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button></form>
+</div>
+</nav>
+<main id="contenuto" class="container sezione">
+<nav aria-label="Percorso di navigazione" class="breadcrumbs">
 <a href="../index.html">Home</a><span class="sep">›</span><span>Energia &amp; Rinnovabili</span>
 </nav>
-<header class="article-head" style="max-width:none;margin-top:6px">
+<header class="testa-pagina">
 <h1>Energia &amp; Rinnovabili</h1>
 <p class="standfirst">Guide per confrontare fotovoltaico, accumulo e riscaldamento: dati, ipotesi, opere e offerte per preparare gli interventi del 2027.</p>
-<section class="cat-guide article-body" style="max-width:820px;margin:0 0 34px">
-<h2>Valutare un intervento energetico per il 2027</h2>
-<p>Prima di confrontare prodotti, raccogli i dati della casa e definisci il servizio richiesto. Fotovoltaico, accumulo e riscaldamento rispondono a esigenze differenti: non esiste una combinazione obbligatoria né una percentuale di risparmio valida per ogni edificio. Separa consumi rilevati, previsioni e condizioni da verificare con il tecnico.</p>
-<h3>Se devi scegliere il riscaldamento</h3>
-<p>Parti dal <a href="../articoli/caldaia-condensazione-o-pompa-di-calore.html">confronto fra caldaia e pompa di calore</a>: chiarisce fabbisogno, costo variabile e ipotesi degli esempi. Poi usa la guida su <a href="../articoli/pompe-calore-confrontare-scop-mandata.html">SCOP e temperatura di mandata</a> per preparare le domande al professionista. Una prestazione dichiarata non descrive automaticamente il funzionamento nella tua casa.</p>
-<h3>Se stai valutando una batteria</h3>
-<p>La guida alle <a href="../articoli/top-5-batterie-accumulo-2026.html">batterie di accumulo: cinque criteri di scelta</a> distingue capacità utile, potenza, compatibilità e backup. Confronta proposte che svolgono lo stesso servizio e chiedi quali dati sostengano la simulazione. La sola capacità in kWh non dimostra quali apparecchi possano essere alimentati contemporaneamente.</p>
-<h3>Prima della richiesta di preventivo</h3>
-<p>Prepara bollette riferite a un periodo riconoscibile, informazioni sull'impianto esistente e cambiamenti d'uso già decisi. Chiedi che la proposta distingua componenti, opere comprese, esclusioni, assistenza e dipendenze del calendario. Se due offerte hanno perimetri diversi, chiarisci le differenze prima di confrontarne i totali.</p>
-<p>Le guide includono esempi illustrativi e schede di lavoro: servono a rendere leggibili le ipotesi, non a promettere risultati economici. Per eventuali incentivi relativi al 2027 verifica misura, fonte ufficiale e requisiti del singolo intervento. Conserva separati prezzo lordo e benefici ancora da confermare, così il confronto rimane utilizzabile anche se le condizioni cambiano.</p>
-</section>
+<span class="curva" aria-hidden="true"></span>
 </header>
-<section aria-label="Articoli della categoria" class="section">
+<section aria-label="Articoli della categoria" class="elenco">
+<div class="card-grid">
+<article class="card s-12 con-foto a-lato apertura">
+<a class="foto" href="/articoli/garanzia-moduli-fotovoltaici-capannone-prodotto-prestazioni.html" tabindex="-1"><img src="/editorial-assets/garanzia-moduli-fotovoltaici-capannone-prodotto-prestazioni.webp" alt="Un modulo fotovoltaico su un banco di ispezione in un capannone industriale, con documenti accanto." width="1200" height="630" fetchpriority="high"></a>
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h2><a href="/articoli/garanzia-moduli-fotovoltaici-capannone-prodotto-prestazioni.html">Garanzia dei moduli fotovoltaici sul capannone: prodotto e prestazioni non sono la stessa cosa</a></h2>
+<p class="card-excerpt">Garanzia prodotto e potenza dei pannelli fotovoltaici: confronta condizioni, soglie, decorrenza e rimedi prima di acquistare i moduli per il capannone.</p>
+<div class="card-meta"><span>24 dic 2026</span><span>12 min</span></div>
+</div>
+</article>
+<article class="card s-5 con-foto">
+<a class="foto" href="/articoli/fotovoltaico-confronto-sezioni-potenza-diversa-kwh-kwp.html" tabindex="-1"><img src="/editorial-assets/fotovoltaico-confronto-sezioni-potenza-diversa-kwh-kwp.webp" alt="Due gruppi di pannelli fotovoltaici con diversa estensione sul tetto di un capannone, separati da un lucernario." width="1200" height="630" loading="lazy" decoding="async"></a>
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="/articoli/fotovoltaico-confronto-sezioni-potenza-diversa-kwh-kwp.html">Fotovoltaico: come confrontare due sezioni dell’impianto con potenza diversa</a></h3>
+<p class="card-excerpt">Confronta due sezioni fotovoltaiche di diversa potenza mediante kWh/kWp, intervalli omogenei e condizioni solari. Esempio pratico per il capannone.</p>
+<div class="card-meta"><span>23 dic 2026</span><span>12 min</span><span>Testo generato con IA</span></div>
+</div>
+</article>
+<article class="card s-4 con-foto">
+<a class="foto" href="/articoli/fotovoltaico-capannone-consumi-notturni.html" tabindex="-1"><img src="/editorial-assets/fotovoltaico-capannone-consumi-notturni.webp" alt="Officina industriale vuota di notte, con macchinari e una luce di servizio ancora accesa." width="1200" height="630" loading="lazy" decoding="async"></a>
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="/articoli/fotovoltaico-capannone-consumi-notturni.html">Fotovoltaico sul capannone: quanto consuma l’azienda di notte?</a></h3>
+<p class="card-excerpt">Come misurare i consumi notturni di un capannone con fotovoltaico: curva di carico, carichi fuori turno e distinzione tra prelievo e fabbisogno.</p>
+<div class="card-meta"><span>23 dic 2026</span><span>12 min</span><span>Testo generato con IA</span></div>
+</div>
+</article>
+<article class="card s-3 con-foto">
+<a class="foto" href="/articoli/fotovoltaico-capannone-neve-produzione-monitoraggio.html" tabindex="-1"><img src="/editorial-assets/fotovoltaico-capannone-neve-produzione-monitoraggio.webp" alt="Copertura di un capannone con pannelli fotovoltaici in parte coperti di neve." width="1200" height="630" loading="lazy" decoding="async"></a>
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="/articoli/fotovoltaico-capannone-neve-produzione-monitoraggio.html">Fotovoltaico sul capannone: quando la neve spiega una produzione quasi nulla?</a></h3>
+<p class="card-excerpt">Produzione fotovoltaica molto bassa dopo la neve? Distingui condizioni ambientali, dati validi e segnali persistenti da riferire al manutentore.</p>
+<div class="card-meta"><span>22 dic 2026</span><span>12 min</span><span>Testo generato con IA</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="/articoli/fotovoltaico-capannone-picco-prelievo-prima-dopo.html">Fotovoltaico sul capannone: come confrontare il picco di prelievo prima e dopo</a></h3>
+<p class="card-excerpt">Il fotovoltaico riduce i kWh acquistati, ma anche il massimo prelievo? Confronta le curve di carico in kW prima e dopo, con un esempio verificabile.</p>
+<div class="card-meta"><span>22 dic 2026</span><span>12 min</span><span>Testo generato con IA</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="/articoli/fotovoltaico-monitoraggio-dati-produzione-mancanti.html">Fotovoltaico sul capannone: cosa fare se mancano i dati di produzione</a></h3>
+<p class="card-excerpt">Nel portale mancano ore di produzione del fotovoltaico? Distingui campioni assenti, zeri e fermo con un riscontro indipendente e un esempio in kWh.</p>
+<div class="card-meta"><span>21 dic 2026</span><span>11 min</span><span>Testo generato con IA</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="/articoli/fotovoltaico-energia-reattiva-bolletta-capannone.html">Fotovoltaico sul capannone: perché resta l’energia reattiva in bolletta?</a></h3>
+<p class="card-excerpt">Con il fotovoltaico scendono i kWh ma la reattiva resta in bolletta? Confronta misure, fasce e versi del contatore prima di intervenire sul rifasamento.</p>
+<div class="card-meta"><span>21 dic 2026</span><span>11 min</span><span>Testo generato con IA</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="/articoli/fotovoltaico-capannone-limite-immissione-giorni-chiusura.html">Fotovoltaico sul capannone con limite di immissione: quanto pesa quando l’azienda è chiusa?</a></h3>
+<p class="card-excerpt">Stima l’energia fotovoltaica limitata nei giorni di chiusura del capannone: misure al punto di connessione, esempio in kWh e domande per confrontare i preventivi.</p>
+<div class="card-meta"><span>20 dic 2026</span><span>11 min</span><span>Testo generato con IA</span></div>
+</div>
+</article>
+<article class="card s-4 con-foto">
+<a class="foto" href="/articoli/fotovoltaico-stringa-corrente-confrontare-monitoraggio.html" tabindex="-1"><img src="/editorial-assets/fotovoltaico-stringa-corrente-confrontare-monitoraggio.webp" alt="Due file parallele di pannelli fotovoltaici viste dalla copertura di un capannone." width="1200" height="630" loading="lazy" decoding="async"></a>
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="/articoli/fotovoltaico-stringa-corrente-confrontare-monitoraggio.html">Fotovoltaico: come verificare una stringa con corrente più bassa</a></h3>
+<p class="card-excerpt">Due stringhe fotovoltaiche mostrano correnti diverse? Confronta canali equivalenti, orari e dati mancanti prima di segnalare l’anomalia.</p>
+<div class="card-meta"><span>20 dic 2026</span><span>11 min</span><span>Testo generato con IA</span></div>
+</div>
+</article>
+<article class="card s-4 con-foto">
+<a class="foto" href="/articoli/rifacimento-tetto-capannone-fermo-fotovoltaico.html" tabindex="-1"><img src="/editorial-assets/rifacimento-tetto-capannone-fermo-fotovoltaico.webp" alt="Un tratto libero di membrana accanto a una fila di moduli fotovoltaici su una copertura industriale" width="1200" height="630" loading="lazy" decoding="async"></a>
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="/articoli/rifacimento-tetto-capannone-fermo-fotovoltaico.html">Rifacimento del tetto del capannone: come stimare il fermo fotovoltaico</a></h3>
+<p class="card-excerpt">Fermo unico o rifacimento per zone? Confronta le ore senza produzione, i costi della fermata e le verifiche di ripartenza del fotovoltaico.</p>
+<div class="card-meta"><span>19 dic 2026</span><span>11 min</span><span>Testo generato con IA</span></div>
+</div>
+</article>
+<article class="card s-4 con-foto">
+<a class="foto" href="/articoli/scadenza-cci-fotovoltaico-pf2-adeguamento-contributo.html" tabindex="-1"><img src="/editorial-assets/scadenza-cci-fotovoltaico-pf2-adeguamento-contributo.webp" alt="Responsabile energia con documenti alla scrivania e un tetto industriale con pannelli fotovoltaici sullo sfondo" width="1200" height="630" loading="lazy" decoding="async"></a>
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="/articoli/scadenza-cci-fotovoltaico-pf2-adeguamento-contributo.html">Scadenza CCI fotovoltaico e PF2: chi deve adeguarsi entro il 31 dicembre?</a></h3>
+<p class="card-excerpt">CCI e PF2: per gli impianti in media tensione il 31 dicembre non indica la stessa scadenza per tutti.</p>
+<div class="card-meta"><span>18 dic 2026</span><span>11 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="/articoli/fotovoltaico-bifacciale-tetto-bianco-capannone.html">Fotovoltaico bifacciale su tetto bianco: quanto rende davvero?</a></h3>
+<p class="card-excerpt">Il tetto bianco aiuta i pannelli bifacciali? Tre scenari per confrontare albedo, distanza dal tetto e kWh totali di un capannone, senza promesse di resa.</p>
+<div class="card-meta"><span>18 dic 2026</span><span>11 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="/articoli/pannelli-fotovoltaici-sporchi-quando-pulire-verifica.html">Pannelli fotovoltaici sporchi: quando conviene pulire e come verificare il recupero</a></h3>
+<p class="card-excerpt">Quando conviene pulire i pannelli fotovoltaici? Una prova su sezioni comparabili aiuta a distinguere sporco, anomalie e guadagni non verificati.</p>
+<div class="card-meta"><span>17 dic 2026</span><span>11 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="/articoli/fotovoltaico-capannone-chiuso-weekend-surplus.html">Fotovoltaico sul capannone chiuso nel weekend: come leggere il surplus</a></h3>
+<p class="card-excerpt">Il capannone è chiuso nel weekend? Confronta produzione, prelievi e immissioni ogni 15 minuti per capire quale surplus puoi usare davvero.</p>
+<div class="card-meta"><span>17 dic 2026</span><span>11 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Accumulo</span>
+<h3><a href="/articoli/fotovoltaico-blackout-backup-carichi.html">Fotovoltaico durante un blackout: quali apparecchi restano alimentati?</a></h3>
+<p class="card-excerpt">Durante un blackout la batteria da sola non basta: confronta utenze protette, potenza di avvio e autonomia con un esempio serale in kWh.</p>
+<div class="card-meta"><span>15 dic 2026</span><span>11 min</span></div>
+</div>
+</article>
+<article class="card s-3 con-foto">
+<a class="foto" href="/articoli/fotovoltaico-app-inverter-contatore-kwh-diversi.html" tabindex="-1"><img src="/editorial-assets/fotovoltaico-app-inverter-contatore-kwh-diversi.webp" alt="Inverter, contatore e tablet in un locale tecnico domestico" width="1200" height="630" loading="lazy" decoding="async"></a>
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="/articoli/fotovoltaico-app-inverter-contatore-kwh-diversi.html">Fotovoltaico: perché app e contatore mostrano kWh diversi?</a></h3>
+<p class="card-excerpt">Produzione, immissione e prelievo non sono lo stesso dato. Confronta app dell’inverter e contatore di scambio sullo stesso periodo, con un esempio in kWh.</p>
+<div class="card-meta"><span>15 dic 2026</span><span>11 min</span></div>
+</div>
+</article>
+<article class="card s-4 con-foto">
+<a class="foto" href="/articoli/fotovoltaico-ombra-camino-confrontare-preventivi.html" tabindex="-1"><img src="/editorial-assets/fotovoltaico-ombra-camino-confrontare-preventivi.webp" alt="Un camino in mattoni proietta un’ombra sui moduli fotovoltaici di un tetto in tegole" width="1200" height="630" loading="lazy" decoding="async"></a>
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="/articoli/fotovoltaico-ombra-camino-confrontare-preventivi.html">Ombra del camino sui pannelli: come confrontare due preventivi fotovoltaici</a></h3>
+<p class="card-excerpt">Quanto pesa l’ombra del camino sul fotovoltaico? Confronta rilievo, produzione con e senza ostacolo e due progetti reali senza confondere kWh e perdite.</p>
+<div class="card-meta"><span>14 dic 2026</span><span>11 min</span></div>
+</div>
+</article>
+<article class="card s-5 con-foto">
+<a class="foto" href="/articoli/cer-calcolare-energia-condivisa-dati-orari.html" tabindex="-1"><img src="/editorial-assets/cer-calcolare-energia-condivisa-dati-orari.webp" alt="Tetto fotovoltaico di una piccola officina di fronte alle abitazioni di un quartiere italiano" width="1200" height="630" loading="lazy" decoding="async"></a>
+<div class="card-body">
+<span class="cat-mini">Comunità energetiche</span>
+<h3><a href="/articoli/cer-calcolare-energia-condivisa-dati-orari.html">CER: come calcolare l’energia condivisa dai dati orari</a></h3>
+<p class="card-excerpt">Il totale mensile non basta per una CER: confronta immissioni e prelievi ora per ora, verifica i dati mancanti e ripeti il calcolo su due profili.</p>
+<div class="card-meta"><span>13 dic 2026</span><span>11 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="/articoli/fotovoltaico-curva-piatta-clipping-limite-immissione.html">Fotovoltaico: curva piatta per inverter o limite di immissione?</a></h3>
+<p class="card-excerpt">La potenza del fotovoltaico si appiattisce a metà giornata? Confronta uscita AC, immissione e consumi per distinguere clipping e limite di rete.</p>
+<div class="card-meta"><span>13 dic 2026</span><span>11 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Accumulo</span>
+<h3><a href="/articoli/misurare-batteria-fotovoltaica-impianto-esistente.html">Batteria fotovoltaica già installata: come misurarne il contributo</a></h3>
+<p class="card-excerpt">Come verificare il contributo di un accumulo già installato, usando le misure di inverter e contatore.</p>
+<div class="card-meta"><span>12 dic 2026</span><span>11 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="/articoli/fotovoltaico-est-ovest-o-sud-consumi-orari.html">Fotovoltaico est-ovest o sud: come scegliere con i consumi orari</a></h3>
+<p class="card-excerpt">Confronta fotovoltaico est-ovest e a sud a uguale potenza: come leggere le simulazioni per falda e stimare l’autoconsumo con un esempio orario.</p>
+<div class="card-meta"><span>12 dic 2026</span><span>11 min</span></div>
+</div>
+</article>
+<article class="card s-3 sponsor" data-company-article="energia-piu-fotovoltaico-accumulo-casa">
+<div class="card-body">
+<span class="cat-mini">Contenuto sponsorizzato</span>
+<h3><a href="/articoli/energia-piu-fotovoltaico-accumulo-casa.html">Energia Più: fotovoltaico e accumulo per la casa</a></h3>
+<p class="card-excerpt">Fotovoltaico e accumulo con Energia Più: come collegare il progetto alla casa, agli orari di consumo e alle esigenze della famiglia.</p>
+<div class="card-meta"><span>18 nov 2026</span><span>12 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Energia</span>
+<h3><a href="/articoli/pompa-calore-unita-esterna-rumore-posizionamento.html">Pompa di calore e rumore: scegliere dove mettere l’unità esterna</a></h3>
+<p class="card-excerpt">Come preparare il sopralluogo per l’unità esterna della pompa di calore: dati acustici, finestre, aria, supporti e accesso alla manutenzione.</p>
+<div class="card-meta"><span>17 nov 2026</span><span>14 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="/articoli/fotovoltaico-kw-kwh-confrontare-offerte.html">Fotovoltaico: kW, kWh e dati da confrontare nelle offerte</a></h3>
+<p class="card-excerpt">Leggi potenza, energia e ipotesi nelle offerte fotovoltaiche. Una tabella per confrontare configurazioni e stime senza confondere kW e kWh.</p>
+<div class="card-meta"><span>8 nov 2026</span><span>12 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Accumulo</span>
+<h3><a href="/articoli/batteria-fotovoltaico-dimensionamento-consumi-serali.html">Batteria fotovoltaica: quanti kWh servono davvero a casa?</a></h3>
+<p class="card-excerpt">Come valutare la taglia dell’accumulo con consumi serali, surplus e capacità utile. Un esempio di calcolo, senza promesse di autonomia totale.</p>
+<div class="card-meta"><span>22 ott 2026</span><span>6 min</span></div>
+</div>
+</article>
+<article class="card s-3 sponsor">
+<div class="card-body">
+<span class="cat-mini">Contenuto sponsorizzato</span>
+<h3><a href="/articoli/fotovoltaico-con-renova-solution-il-profilo-duso-prima-della-taglia.html">Renova Solution: fotovoltaico per la casa in Friuli e Veneto</a></h3>
+<p class="card-excerpt">Renova Solution progetta e installa fotovoltaico per la casa in Friuli Venezia Giulia e Veneto. Consumi, accumulo e caratteristiche dell’immobile.</p>
+<div class="card-meta"><span>22 ott 2026</span><span>5 min</span></div>
+</div>
+</article>
+<article class="card s-3 sponsor">
+<div class="card-body">
+<span class="cat-mini">Contenuto sponsorizzato</span>
+<h3><a href="/articoli/innovasol-preparare-la-climatizzazione-pensando-a-ogni-stanza.html">Innovasol: progettazione e installazione della climatizzazione in Sicilia</a></h3>
+<p class="card-excerpt">Innovasol progetta e installa impianti di climatizzazione in Sicilia. Ambienti, arredi e uso delle stanze aiutano a scegliere la soluzione per la casa.</p>
+<div class="card-meta"><span>22 ott 2026</span><span>5 min</span></div>
+</div>
+</article>
+<article class="card s-3 sponsor">
+<div class="card-body">
+<span class="cat-mini">Contenuto sponsorizzato</span>
+<h3><a href="/articoli/green-energy-group-il-progetto-fotovoltaico-incontra-gli-orari-dellimpresa.html">Green Energy Group: impianti fotovoltaici per le aziende</a></h3>
+<p class="card-excerpt">Green Energy Group realizza impianti fotovoltaici per le aziende. Consumi, orari di attività e caratteristiche dell’edificio guidano il progetto.</p>
+<div class="card-meta"><span>22 ott 2026</span><span>5 min</span></div>
+</div>
+</article>
+<article class="card s-3 sponsor">
+<div class="card-body">
+<span class="cat-mini">Contenuto sponsorizzato</span>
+<h3><a href="../articoli/fotovoltaico-non-produce-responsabilita.html">L’impianto fotovoltaico non produce quanto promesso: chi risponde tra installatore, progettista e fornitore</a></h3>
+<p class="card-excerpt">Quando il fotovoltaico non produce: responsabilità di installatore, progettista e fornitore, garanzie di rendimento e difetti di progetto.</p>
+<div class="card-meta"><span>15 set 2026</span><span>6 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Comunità energetiche</span>
+<h3><a href="../articoli/vendere-fotovoltaico-aziende-chi-decide.html">Grandi impianti fotovoltaici e comunità energetiche: chi decide davvero e come lo si raggiunge</a></h3>
+<p class="card-excerpt">Fotovoltaico industriale e CER: energy manager, CFO o titolare? Chi decide l’acquisto in azienda e con quali canali lo si raggiunge davvero.</p>
+<div class="card-meta"><span>14 set 2026</span><span>6 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Accumulo</span>
+<h3><a href="../articoli/top-5-batterie-accumulo-2026.html">batterie di accumulo: cinque criteri di scelta</a></h3>
+<p class="card-excerpt">Capacità utile, potenza, compatibilità, garanzia e backup: cinque criteri per confrontare batterie fotovoltaiche. Esempio e scheda CSV gratuita.</p>
+<div class="card-meta"><span>31 lug 2026</span><span>12 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Comunità energetiche</span>
+<h3><a href="../articoli/cer-condominio-caso-studio.html">Comunità energetica in condominio: come funziona davvero, con i numeri</a></h3>
+<p class="card-excerpt">Comunità energetica in condominio: come costituirla, quanto rende l'incentivo, il riparto tra condomini e un caso studio con numeri reali.</p>
+<div class="card-meta"><span>30 lug 2026</span><span>12 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Energia</span>
+<h3><a href="../articoli/caldaia-condensazione-o-pompa-di-calore.html">confronto fra caldaia e pompa di calore</a></h3>
+<p class="card-excerpt">Caldaia o pompa di calore quando in casa c'è il fotovoltaico: fabbisogno, SCOP, prezzi e quanta energia dell'impianto la pompa usa davvero d'inverno. Scenari ed esempi.</p>
+<div class="card-meta"><span>29 lug 2026</span><span>12 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="../articoli/pannelli-fotovoltaici-tecnologie-topcon-hjt.html">Pannelli fotovoltaici TOPCon, HJT e PERC: quale tecnologia conviene nel 2026</a></h3>
+<p class="card-excerpt">Pannelli fotovoltaici TOPCon, HJT e PERC a confronto: efficienza, resa reali, degrado, garanzie e prezzi 2026. Quale tecnologia scegliere per il tetto.</p>
+<div class="card-meta"><span>27 lug 2026</span><span>12 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Accumulo</span>
+<h3><a href="../articoli/accumulo-fotovoltaico-batterie-guida.html">Batterie di accumulo fotovoltaico: prezzi, taglie e quando conviene davvero</a></h3>
+<p class="card-excerpt">Batteria di accumulo fotovoltaico: prezzi 2026 per taglia, chimiche LFP e NMC, dimensionamento in kWh, detrazione 50% e quando conviene davvero.</p>
+<div class="card-meta"><span>22 lug 2026</span><span>13 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Fotovoltaico</span>
+<h3><a href="../articoli/fotovoltaico-costi-permessi-2026.html">Fotovoltaico sul tetto: costi, permessi e iter autorizzativo nel 2026</a></h3>
+<p class="card-excerpt">Fotovoltaico sul tetto nel 2026: quanto costa un impianto chiavi in mano, quando servono i permessi e come funziona l'iter autorizzativo e incentivi.</p>
+<div class="card-meta"><span>14 lug 2026</span><span>8 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Comunità energetiche</span>
+<h3><a href="../articoli/comunita-energetiche-cer-guida.html">Comunità energetiche (CER): cosa sono, quanto si guadagna e come crearne una</a></h3>
+<p class="card-excerpt">Comunità energetiche rinnovabili (CER): cosa sono, quanto si guadagna con l'incentivo ventennale e come costituirne una passo passo nel 2026.</p>
+<div class="card-meta"><span>8 lug 2026</span><span>8 min</span></div>
+</div>
+</article>
+<article class="card s-3">
+<div class="card-body">
+<span class="cat-mini">Energia</span>
+<h3><a href="../articoli/riscaldamento-a-pavimento-pro-contro.html">Riscaldamento a pavimento: pro, contro, costi al mq e consumi reali</a></h3>
+<p class="card-excerpt">Riscaldamento a pavimento con pompa di calore e fotovoltaico: costi al mq, consumi, cosa copre davvero l'impianto in inverno e in estate, pro e contro.</p>
+<div class="card-meta"><span>6 lug 2026</span><span>8 min</span></div>
+</div>
+</article>
+</div>
+</section>
+<div class="striscia-ad">
+<div aria-label="Spazio pubblicitario" class="ad-slot ad-leaderboard has-ad" data-ad-slot="leaderboard-top" role="complementary"><span class="ad-tag">Pubblicità</span><a class="ad-link" href="https://www.ediliziaincloud.com/?utm_source=ilgiornaleedile&amp;utm_medium=banner&amp;utm_campaign=ediliziaincloud&amp;utm_content=leaderboard-top" rel="sponsored noopener" target="_blank"><img alt="EdiliziaInCloud — il gestionale con AI per imprese edili: margini di cantiere, fatturazione e CRM. Prova gratuita di 31 giorni" decoding="async" height="180" loading="lazy" src="../assets/ads/eic-leaderboard.webp" width="1940"/></a></div>
+</div>
+<div class="sezione-guida">
 <!-- editorial-reading-paths:start -->
 <section class="cat-guide article-body" aria-labelledby="percorso-lettura">
 <h2 id="percorso-lettura">Da dove iniziare</h2>
@@ -357,242 +675,52 @@
 <p>Per il riscaldamento e l’uso condiviso dell’energia, passa alle domande del progetto specifico. <a href="/articoli/pompe-calore-confrontare-scop-mandata.html">Pompe di calore con il fotovoltaico: SCOP, mandata e condizioni della prova</a> · <a href="/articoli/riscaldamento-a-pavimento-pro-contro.html">Riscaldamento a pavimento con pompa di calore e fotovoltaico: pro, contro e costi</a> · <a href="/articoli/comunita-energetiche-cer-guida.html">Comunità energetiche (CER): cosa sono, quanto si guadagna e come crearne una</a> · <a href="/articoli/cer-condominio-caso-studio.html">Comunità energetica in condominio: come funziona davvero, con i numeri</a>.</p>
 </section>
 <!-- editorial-reading-paths:end -->
-<div class="card-grid">
-<article class="card">
-<a href="/articoli/garanzia-moduli-fotovoltaici-capannone-prodotto-prestazioni.html"><div class="thumb ar-3-2 has-img"><img alt="Un modulo fotovoltaico su un banco di ispezione in un capannone industriale, con documenti accanto." class="thumb-img" height="630" loading="lazy" src="/editorial-assets/garanzia-moduli-fotovoltaici-capannone-prodotto-prestazioni.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/garanzia-moduli-fotovoltaici-capannone-prodotto-prestazioni.html">Garanzia dei moduli fotovoltaici sul capannone: prodotto e prestazioni non sono la stessa cosa</a></h3><p class="card-excerpt">Testo generato con IA. Garanzia prodotto e potenza dei pannelli fotovoltaici: confronta condizioni, soglie, decorrenza e rimedi prima di acquistare i moduli per il capannone.</p><div class="card-meta"><span>24 dic 2026</span><span>12 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/fotovoltaico-confronto-sezioni-potenza-diversa-kwh-kwp.html"><div class="thumb ar-3-2 has-img"><img alt="Due gruppi di pannelli fotovoltaici con diversa estensione sul tetto di un capannone, separati da un lucernario." class="thumb-img" height="630" loading="lazy" src="/editorial-assets/fotovoltaico-confronto-sezioni-potenza-diversa-kwh-kwp.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/fotovoltaico-confronto-sezioni-potenza-diversa-kwh-kwp.html">Fotovoltaico: come confrontare due sezioni dell’impianto con potenza diversa</a></h3><p class="card-excerpt">Testo generato con intelligenza artificiale. Confronta due sezioni fotovoltaiche di diversa potenza mediante kWh/kWp, intervalli omogenei e condizioni solari. Esempio pratico per il capannone.</p><div class="card-meta"><span>23 dic 2026</span><span>12 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/fotovoltaico-capannone-consumi-notturni.html"><div class="thumb ar-3-2 has-img"><img alt="Officina industriale vuota di notte, con macchinari e una luce di servizio ancora accesa." class="thumb-img" height="630" loading="lazy" src="/editorial-assets/fotovoltaico-capannone-consumi-notturni.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/fotovoltaico-capannone-consumi-notturni.html">Fotovoltaico sul capannone: quanto consuma l’azienda di notte?</a></h3><p class="card-excerpt">Testo generato con intelligenza artificiale. Come misurare i consumi notturni di un capannone con fotovoltaico: curva di carico, carichi fuori turno e distinzione tra prelievo e fabbisogno.</p><div class="card-meta"><span>23 dic 2026</span><span>12 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/fotovoltaico-capannone-neve-produzione-monitoraggio.html"><div class="thumb ar-3-2 has-img"><img alt="Copertura di un capannone con pannelli fotovoltaici in parte coperti di neve." class="thumb-img" height="630" loading="lazy" src="/editorial-assets/fotovoltaico-capannone-neve-produzione-monitoraggio.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/fotovoltaico-capannone-neve-produzione-monitoraggio.html">Fotovoltaico sul capannone: quando la neve spiega una produzione quasi nulla?</a></h3><p class="card-excerpt">Testo generato con intelligenza artificiale. Produzione fotovoltaica molto bassa dopo la neve? Distingui condizioni ambientali, dati validi e segnali persistenti da riferire al manutentore.</p><div class="card-meta"><span>22 dic 2026</span><span>12 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/fotovoltaico-capannone-picco-prelievo-prima-dopo.html"><div class="thumb ar-3-2 has-img"><img alt="Capannone industriale con pannelli fotovoltaici visibile dal reparto produttivo." class="thumb-img" height="630" loading="lazy" src="/editorial-assets/fotovoltaico-capannone-picco-prelievo-prima-dopo.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/fotovoltaico-capannone-picco-prelievo-prima-dopo.html">Fotovoltaico sul capannone: come confrontare il picco di prelievo prima e dopo</a></h3><p class="card-excerpt">Testo generato con intelligenza artificiale. Il fotovoltaico riduce i kWh acquistati, ma anche il massimo prelievo? Confronta le curve di carico in kW prima e dopo, con un esempio verificabile.</p><div class="card-meta"><span>22 dic 2026</span><span>12 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/fotovoltaico-monitoraggio-dati-produzione-mancanti.html"><div class="thumb ar-3-2 has-img"><img alt="Schermo di monitoraggio del fotovoltaico in ufficio, con i pannelli del capannone visibili dalla finestra." class="thumb-img" height="630" loading="lazy" src="/editorial-assets/fotovoltaico-monitoraggio-dati-produzione-mancanti.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/fotovoltaico-monitoraggio-dati-produzione-mancanti.html">Fotovoltaico sul capannone: cosa fare se mancano i dati di produzione</a></h3><p class="card-excerpt">Testo generato con intelligenza artificiale. Nel portale mancano ore di produzione del fotovoltaico? Distingui campioni assenti, zeri e fermo con un riscontro indipendente e un esempio in kWh.</p><div class="card-meta"><span>21 dic 2026</span><span>11 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/fotovoltaico-energia-reattiva-bolletta-capannone.html"><div class="thumb ar-3-2 has-img"><img alt="Contatore elettrico visibile dietro il vetro di un quadro chiuso all’interno di un capannone." class="thumb-img" height="630" loading="lazy" src="/editorial-assets/fotovoltaico-energia-reattiva-bolletta-capannone.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/fotovoltaico-energia-reattiva-bolletta-capannone.html">Fotovoltaico sul capannone: perché resta l’energia reattiva in bolletta?</a></h3><p class="card-excerpt">Testo generato con intelligenza artificiale. Con il fotovoltaico scendono i kWh ma la reattiva resta in bolletta? Confronta misure, fasce e versi del contatore prima di intervenire sul rifasamento.</p><div class="card-meta"><span>21 dic 2026</span><span>11 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/fotovoltaico-capannone-limite-immissione-giorni-chiusura.html"><div class="thumb ar-3-2 has-img"><img alt="Un quadro chiuso con finestrella accanto alla serranda abbassata di un capannone con moduli fotovoltaici sul tetto." class="thumb-img" height="630" loading="lazy" src="/editorial-assets/fotovoltaico-capannone-limite-immissione-giorni-chiusura.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/fotovoltaico-capannone-limite-immissione-giorni-chiusura.html">Fotovoltaico sul capannone con limite di immissione: quanto pesa quando l’azienda è chiusa?</a></h3><p class="card-excerpt">Testo generato con intelligenza artificiale. Stima l’energia fotovoltaica limitata nei giorni di chiusura del capannone: misure al punto di connessione, esempio in kWh e domande per confrontare i preventivi.</p><div class="card-meta"><span>20 dic 2026</span><span>11 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/fotovoltaico-stringa-corrente-confrontare-monitoraggio.html"><div class="thumb ar-3-2 has-img"><img alt="Due file parallele di pannelli fotovoltaici viste dalla copertura di un capannone." class="thumb-img" height="630" loading="lazy" src="/editorial-assets/fotovoltaico-stringa-corrente-confrontare-monitoraggio.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/fotovoltaico-stringa-corrente-confrontare-monitoraggio.html">Fotovoltaico: come verificare una stringa con corrente più bassa</a></h3><p class="card-excerpt">Testo generato con intelligenza artificiale. Due stringhe fotovoltaiche mostrano correnti diverse? Confronta canali equivalenti, orari e dati mancanti prima di segnalare l’anomalia.</p><div class="card-meta"><span>20 dic 2026</span><span>11 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/rifacimento-tetto-capannone-fermo-fotovoltaico.html"><div class="thumb ar-3-2 has-img"><img alt="Un tratto libero di membrana accanto a una fila di moduli fotovoltaici su una copertura industriale" class="thumb-img" height="630" loading="lazy" src="/editorial-assets/rifacimento-tetto-capannone-fermo-fotovoltaico.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/rifacimento-tetto-capannone-fermo-fotovoltaico.html">Rifacimento del tetto del capannone: come stimare il fermo fotovoltaico</a></h3><p class="card-excerpt">Testo generato con intelligenza artificiale. Fermo unico o rifacimento per zone? Confronta le ore senza produzione, i costi della fermata e le verifiche di ripartenza del fotovoltaico.</p><div class="card-meta"><span>19 dic 2026</span><span>11 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/scadenza-cci-fotovoltaico-pf2-adeguamento-contributo.html"><div class="thumb ar-3-2 has-img"><img alt="Responsabile energia con documenti alla scrivania e un tetto industriale con pannelli fotovoltaici sullo sfondo" class="thumb-img" height="630" loading="lazy" src="/editorial-assets/scadenza-cci-fotovoltaico-pf2-adeguamento-contributo.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/scadenza-cci-fotovoltaico-pf2-adeguamento-contributo.html">Scadenza CCI fotovoltaico e PF2: chi deve adeguarsi entro il 31 dicembre?</a></h3><p class="card-excerpt">Il testo è stato generato con intelligenza artificiale. CCI e PF2: per gli impianti in media tensione il 31 dicembre non indica la stessa scadenza per tutti.</p><div class="card-meta"><span>18 dic 2026</span><span>11 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/fotovoltaico-bifacciale-tetto-bianco-capannone.html"><div class="thumb ar-3-2 has-img"><img alt="File di pannelli fotovoltaici sopra una copertura industriale chiara, con spazio visibile sotto il bordo dei moduli" class="thumb-img" height="630" loading="lazy" src="/editorial-assets/fotovoltaico-bifacciale-tetto-bianco-capannone.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/fotovoltaico-bifacciale-tetto-bianco-capannone.html">Fotovoltaico bifacciale su tetto bianco: quanto rende davvero?</a></h3><p class="card-excerpt">Il tetto bianco aiuta i pannelli bifacciali? Tre scenari per confrontare albedo, distanza dal tetto e kWh totali di un capannone, senza promesse di resa.</p><div class="card-meta"><span>17 dic 2026</span><span>11 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/pannelli-fotovoltaici-sporchi-quando-pulire-verifica.html"><div class="thumb ar-3-2 has-img"><img alt="Deposito di polvere lungo il bordo inferiore di alcuni moduli fotovoltaici" class="thumb-img" height="630" loading="lazy" src="/editorial-assets/pannelli-fotovoltaici-sporchi-quando-pulire-verifica.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/pannelli-fotovoltaici-sporchi-quando-pulire-verifica.html">Pannelli fotovoltaici sporchi: quando conviene pulire e come verificare il recupero</a></h3><p class="card-excerpt">Quando conviene pulire i pannelli fotovoltaici? Una prova su sezioni comparabili aiuta a distinguere sporco, anomalie e guadagni non verificati.</p><div class="card-meta"><span>17 dic 2026</span><span>11 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/fotovoltaico-capannone-chiuso-weekend-surplus.html"><div class="thumb ar-3-2 has-img"><img alt="Pannelli fotovoltaici sul tetto di un capannone con portone abbassato e piazzale vuoto" class="thumb-img" height="630" loading="lazy" src="/editorial-assets/fotovoltaico-capannone-chiuso-weekend-surplus.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/fotovoltaico-capannone-chiuso-weekend-surplus.html">Fotovoltaico sul capannone chiuso nel weekend: come leggere il surplus</a></h3><p class="card-excerpt">Il capannone è chiuso nel weekend? Confronta produzione, prelievi e immissioni ogni 15 minuti per capire quale surplus puoi usare davvero.</p><div class="card-meta"><span>17 dic 2026</span><span>11 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/fotovoltaico-blackout-backup-carichi.html"><div class="thumb ar-3-2 has-img"><img alt="Pannelli solari su un’abitazione con alcune finestre illuminate al crepuscolo" class="thumb-img" height="630" loading="lazy" src="/editorial-assets/fotovoltaico-blackout-backup-carichi.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/fotovoltaico-blackout-backup-carichi.html">Fotovoltaico durante un blackout: quali apparecchi restano alimentati?</a></h3><p class="card-excerpt">Durante un blackout la batteria da sola non basta: confronta utenze protette, potenza di avvio e autonomia con un esempio serale in kWh.</p><div class="card-meta"><span>15 dic 2026</span><span>11 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/fotovoltaico-app-inverter-contatore-kwh-diversi.html"><div class="thumb ar-3-2 has-img"><img alt="Inverter, contatore e tablet in un locale tecnico domestico" class="thumb-img" height="630" loading="lazy" src="/editorial-assets/fotovoltaico-app-inverter-contatore-kwh-diversi.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/fotovoltaico-app-inverter-contatore-kwh-diversi.html">Fotovoltaico: perché app e contatore mostrano kWh diversi?</a></h3><p class="card-excerpt">Produzione, immissione e prelievo non sono lo stesso dato. Confronta app dell’inverter e contatore di scambio sullo stesso periodo, con un esempio in kWh.</p><div class="card-meta"><span>15 dic 2026</span><span>11 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/fotovoltaico-ombra-camino-confrontare-preventivi.html"><div class="thumb ar-3-2 has-img"><img alt="Un camino in mattoni proietta un’ombra sui moduli fotovoltaici di un tetto in tegole" class="thumb-img" height="630" loading="lazy" src="/editorial-assets/fotovoltaico-ombra-camino-confrontare-preventivi.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/fotovoltaico-ombra-camino-confrontare-preventivi.html">Ombra del camino sui pannelli: come confrontare due preventivi fotovoltaici</a></h3><p class="card-excerpt">Quanto pesa l’ombra del camino sul fotovoltaico? Confronta rilievo, produzione con e senza ostacolo e due progetti reali senza confondere kWh e perdite.</p><div class="card-meta"><span>14 dic 2026</span><span>11 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/cer-calcolare-energia-condivisa-dati-orari.html"><div class="thumb ar-3-2 has-img"><img alt="Tetto fotovoltaico di una piccola officina di fronte alle abitazioni di un quartiere italiano" class="thumb-img" height="630" loading="lazy" src="/editorial-assets/cer-calcolare-energia-condivisa-dati-orari.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/cer-calcolare-energia-condivisa-dati-orari.html">CER: come calcolare l’energia condivisa dai dati orari</a></h3><p class="card-excerpt">Il totale mensile non basta per una CER: confronta immissioni e prelievi ora per ora, verifica i dati mancanti e ripeti il calcolo su due profili.</p><div class="card-meta"><span>13 dic 2026</span><span>11 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/fotovoltaico-curva-piatta-clipping-limite-immissione.html"><div class="thumb ar-3-2 has-img"><img alt="Tecnico osserva le curve di potenza su un tablet con il tetto fotovoltaico sullo sfondo" class="thumb-img" height="630" loading="lazy" src="/editorial-assets/fotovoltaico-curva-piatta-clipping-limite-immissione.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/fotovoltaico-curva-piatta-clipping-limite-immissione.html">Fotovoltaico: curva piatta per inverter o limite di immissione?</a></h3><p class="card-excerpt">La potenza del fotovoltaico si appiattisce a metà giornata? Confronta uscita AC, immissione e consumi per distinguere clipping e limite di rete.</p><div class="card-meta"><span>13 dic 2026</span><span>11 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/fotovoltaico-est-ovest-o-sud-consumi-orari.html"><div class="thumb ar-3-2 has-img"><img alt="Pannelli fotovoltaici sulle due falde di un tetto in coppi" class="thumb-img" height="630" loading="lazy" src="/editorial-assets/fotovoltaico-est-ovest-o-sud-consumi-orari.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/fotovoltaico-est-ovest-o-sud-consumi-orari.html">Fotovoltaico est-ovest o sud: come scegliere con i consumi orari</a></h3><p class="card-excerpt">Confronta fotovoltaico est-ovest e a sud a uguale potenza: come leggere le simulazioni per falda e stimare l’autoconsumo con un esempio orario.</p><div class="card-meta"><span>12 dic 2026</span><span>11 min</span></div></div>
-</article>
-<article class="card">
-<a href="/articoli/misurare-batteria-fotovoltaica-impianto-esistente.html"><div class="thumb ar-3-2 has-img"><img alt="Batteria e inverter in un locale tecnico domestico" class="thumb-img" height="630" loading="lazy" src="/editorial-assets/misurare-batteria-fotovoltaica-impianto-esistente.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body"><span class="cat-mini">Energia &amp; Rinnovabili</span><h3><a href="/articoli/misurare-batteria-fotovoltaica-impianto-esistente.html">Batteria fotovoltaica già installata: come misurarne il contributo</a></h3><p class="card-excerpt">Come verificare il contributo di un accumulo già installato, usando le misure di inverter e contatore.</p><div class="card-meta"><span>12 dic 2026</span><span>11 min</span></div></div>
-</article>
-<article class="card" data-company-article="energia-piu-fotovoltaico-accumulo-casa"><a href="/articoli/energia-piu-fotovoltaico-accumulo-casa.html"><img class="thumb-img" src="/editorial-assets/energia-piu-fotovoltaico-accumulo-casa.webp" alt="Abitazione con pannelli fotovoltaici sul tetto: immagine originale AI illustrativa, non un impianto realizzato da Energia Più." width="1200" height="675" loading="lazy"></a><div class="card-body"><span class="cat-mini">Energia e Rinnovabili</span><h3><a href="/articoli/energia-piu-fotovoltaico-accumulo-casa.html">Energia Più: fotovoltaico e accumulo per la casa</a></h3><p class="card-excerpt">Fotovoltaico e accumulo con Energia Più: come collegare il progetto alla casa, agli orari di consumo e alle esigenze della famiglia.</p><div class="card-meta"><span>18 nov 2026</span><span>12 min</span></div></div></article>
-<article class="card">
-<a href="/articoli/batteria-fotovoltaico-dimensionamento-consumi-serali.html"><div class="thumb t-energia ar-3-2 has-img"><img alt="Accumulo domestico illustrativo e tetto fotovoltaico al tramonto" class="thumb-img" height="630" loading="lazy" src="/editorial-assets/batteria-fotovoltaico-dimensionamento-consumi-serali.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body">
-<span class="cat-mini">Energia &amp; Rinnovabili</span>
-<h3><a href="/articoli/batteria-fotovoltaico-dimensionamento-consumi-serali.html">Batteria fotovoltaica: quanti kWh servono davvero a casa?</a></h3>
-<p class="card-excerpt">Come valutare la taglia dell’accumulo con consumi serali, surplus e capacità utile. Un esempio di calcolo, senza promesse di autonomia totale.</p>
-<div class="card-meta"><span>15 set 2026</span><span>6 min</span></div>
-</div>
-</article><article class="card">
-<a href="/articoli/fotovoltaico-con-renova-solution-il-profilo-duso-prima-della-taglia.html"><div class="thumb t-energia ar-3-2 has-img"><img alt="Casa illustrativa con serramenti e pannelli solari, non un progetto documentato di Renova Solution" class="thumb-img" height="630" loading="lazy" src="/editorial-assets/renova-solution.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili · Sponsorizzato</span></div></a>
-<div class="card-body">
-<span class="cat-mini">Energia &amp; Rinnovabili · Sponsorizzato</span>
-<h3><a href="/articoli/fotovoltaico-con-renova-solution-il-profilo-duso-prima-della-taglia.html">Renova Solution: fotovoltaico per la casa in Friuli e Veneto</a></h3>
-<p class="card-excerpt">Contenuto sponsorizzato · Renova Solution. Renova Solution progetta e installa fotovoltaico per la casa in Friuli Venezia Giulia e Veneto. Consumi, accumulo e caratteristiche dell’immobile.</p>
-<div class="card-meta"><span>22 ott 2026</span><span>5 min</span></div>
-</div>
-</article><article class="card">
-<a href="/articoli/innovasol-preparare-la-climatizzazione-pensando-a-ogni-stanza.html"><div class="thumb t-energia ar-3-2 has-img"><img alt="Abitazione mediterranea illustrativa con solare e climatizzazione, non un impianto reale di Innovasol" class="thumb-img" height="630" loading="lazy" src="/editorial-assets/innovasol.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili · Sponsorizzato</span></div></a>
-<div class="card-body">
-<span class="cat-mini">Energia &amp; Rinnovabili · Sponsorizzato</span>
-<h3><a href="/articoli/innovasol-preparare-la-climatizzazione-pensando-a-ogni-stanza.html">Innovasol: progettazione e installazione della climatizzazione in Sicilia</a></h3>
-<p class="card-excerpt">Contenuto sponsorizzato · Innovasol. Innovasol progetta e installa impianti di climatizzazione in Sicilia. Ambienti, arredi e uso delle stanze aiutano a scegliere la soluzione per la casa.</p>
-<div class="card-meta"><span>22 ott 2026</span><span>5 min</span></div>
-</div>
-</article><article class="card">
-<a href="/articoli/green-energy-group-il-progetto-fotovoltaico-incontra-gli-orari-dellimpresa.html"><div class="thumb t-energia ar-3-2 has-img"><img alt="Edificio produttivo con pannelli fotovoltaici sulla copertura: immagine originale AI illustrativa, non una realizzazione Green Energy Group." class="thumb-img" height="675" loading="lazy" src="/editorial-assets/green-energy-group-fotovoltaico-aziende.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili · Sponsorizzato</span></div></a>
-<div class="card-body">
-<span class="cat-mini">Energia &amp; Rinnovabili · Sponsorizzato</span>
-<h3><a href="/articoli/green-energy-group-il-progetto-fotovoltaico-incontra-gli-orari-dellimpresa.html">Green Energy Group: impianti fotovoltaici per le aziende</a></h3>
-<p class="card-excerpt">Contenuto sponsorizzato · Green Energy Group. Green Energy Group realizza impianti fotovoltaici per le aziende. Consumi, orari di attività e caratteristiche dell’edificio guidano il progetto.</p>
-<div class="card-meta"><span>22 ott 2026</span><span>5 min</span></div>
-</div>
-</article>
-<article class="card">
-<a href="../articoli/fotovoltaico-non-produce-responsabilita.html"><div class="thumb t-energia ar-3-2 has-img"><img alt="Energia &amp; Rinnovabili" class="thumb-img" height="630" loading="lazy" src="../assets/covers/fotovoltaico-non-produce-responsabilita.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body">
-<span class="cat-mini">Energia &amp; Rinnovabili</span>
-<h3><a href="../articoli/fotovoltaico-non-produce-responsabilita.html">L’impianto fotovoltaico non produce quanto promesso: chi risponde tra installatore, progettista e fornitore</a></h3>
-<p class="card-excerpt">Quando il fotovoltaico non produce: responsabilità di installatore, progettista e fornitore, garanzie di rendimento e difetti di progetto.</p>
-<div class="card-meta"><span>15 set 2026</span><span>6 min</span></div>
-</div>
-</article>
-<article class="card">
-<a href="../articoli/vendere-fotovoltaico-aziende-chi-decide.html"><div class="thumb t-energia ar-3-2 has-img"><img alt="Energia &amp; Rinnovabili" class="thumb-img" height="630" loading="lazy" src="../assets/covers/vendere-fotovoltaico-aziende-chi-decide.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body">
-<span class="cat-mini">Energia &amp; Rinnovabili</span>
-<h3><a href="../articoli/vendere-fotovoltaico-aziende-chi-decide.html">Grandi impianti fotovoltaici e comunità energetiche: chi decide davvero e come lo si raggiunge</a></h3>
-<p class="card-excerpt">Fotovoltaico industriale e CER: energy manager, CFO o titolare? Chi decide l’acquisto in azienda e con quali canali lo si raggiunge davvero.</p>
-<div class="card-meta"><span>14 set 2026</span><span>6 min</span></div>
-</div>
-</article>
-<article class="card">
-<a href="../articoli/top-5-batterie-accumulo-2026.html"><div class="thumb t-energia ar-3-2 has-img"><img alt="Energia &amp; Rinnovabili" class="thumb-img" height="630" loading="lazy" src="../assets/covers/top-5-batterie-accumulo-2026.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body">
-<span class="cat-mini">Energia &amp; Rinnovabili</span>
-<h3><a href="../articoli/top-5-batterie-accumulo-2026.html">batterie di accumulo: cinque criteri di scelta</a></h3>
-<p class="card-excerpt">batterie di accumulo: cinque criteri di scelta: Tesla, BYD, Huawei, Pylontech e Sonnen a…</p>
-<div class="card-meta"><span>31/07/2026</span></div>
-</div>
-</article>
-<article class="card">
-<a href="../articoli/cer-condominio-caso-studio.html"><div class="thumb t-energia ar-3-2 has-img"><img alt="Energia &amp; Rinnovabili" class="thumb-img" height="630" loading="lazy" src="../assets/covers/cer-condominio-caso-studio.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body">
-<span class="cat-mini">Energia &amp; Rinnovabili</span>
-<h3><a href="../articoli/cer-condominio-caso-studio.html">Comunità energetica in condominio: come funziona davvero, con i numeri</a></h3>
-<p class="card-excerpt">Comunità energetica in condominio: come costituirla, quanto rende l'incentivo, il riparto tra condomini e un…</p>
-<div class="card-meta"><span>30/07/2026</span></div>
-</div>
-</article>
-<article class="card">
-<a href="../articoli/caldaia-condensazione-o-pompa-di-calore.html"><div class="thumb t-energia ar-3-2 has-img"><img alt="Energia &amp; Rinnovabili" class="thumb-img" height="630" loading="lazy" src="../assets/covers/caldaia-condensazione-o-pompa-di-calore.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body">
-<span class="cat-mini">Energia &amp; Rinnovabili</span>
-<h3><a href="../articoli/caldaia-condensazione-o-pompa-di-calore.html">confronto fra caldaia e pompa di calore</a></h3>
-<p class="card-excerpt">Caldaia a condensazione o pompa di calore nel 2026? Costi, consumi reali, quando la pompa di calore conviene…</p>
-<div class="card-meta"><span>29/07/2026</span></div>
-</div>
-</article>
-<article class="card">
-<a href="../articoli/pannelli-fotovoltaici-tecnologie-topcon-hjt.html"><div class="thumb t-energia ar-3-2 has-img"><img alt="Energia &amp; Rinnovabili" class="thumb-img" height="630" loading="lazy" src="../assets/covers/pannelli-fotovoltaici-tecnologie-topcon-hjt.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body">
-<span class="cat-mini">Energia &amp; Rinnovabili</span>
-<h3><a href="../articoli/pannelli-fotovoltaici-tecnologie-topcon-hjt.html">Pannelli fotovoltaici TOPCon, HJT e PERC: quale tecnologia conviene nel 2026</a></h3>
-<p class="card-excerpt">Pannelli fotovoltaici TOPCon, HJT e PERC a confronto: efficienza, resa reali, degrado, garanzie e prezzi…</p>
-<div class="card-meta"><span>27/07/2026</span></div>
-</div>
-</article>
-<article class="card">
-<a href="../articoli/accumulo-fotovoltaico-batterie-guida.html"><div class="thumb t-energia ar-3-2 has-img"><img alt="Energia &amp; Rinnovabili" class="thumb-img" height="630" loading="lazy" src="../assets/covers/accumulo-fotovoltaico-batterie-guida.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body">
-<span class="cat-mini">Energia &amp; Rinnovabili</span>
-<h3><a href="../articoli/accumulo-fotovoltaico-batterie-guida.html">Batterie di accumulo fotovoltaico: prezzi, taglie e quando conviene davvero</a></h3>
-<p class="card-excerpt">Batteria di accumulo fotovoltaico: prezzi 2026 per taglia, chimiche LFP e NMC, dimensionamento in kWh,…</p>
-<div class="card-meta"><span>22/07/2026</span></div>
-</div>
-</article>
-<article class="card">
-<a href="../articoli/fotovoltaico-costi-permessi-2026.html"><div class="thumb t-energia ar-3-2 has-img"><img alt="Energia &amp; Rinnovabili" class="thumb-img" height="630" loading="lazy" src="../assets/covers/fotovoltaico-costi-permessi-2026.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body">
-<span class="cat-mini">Energia &amp; Rinnovabili</span>
-<h3><a href="../articoli/fotovoltaico-costi-permessi-2026.html">Fotovoltaico sul tetto: costi, permessi e iter autorizzativo nel 2026</a></h3>
-<p class="card-excerpt">Fotovoltaico sul tetto nel 2026: quanto costa un impianto chiavi in mano, quando servono i permessi e come…</p>
-<div class="card-meta"><span>14/07/2026</span></div>
-</div>
-</article>
-<article class="card">
-<a href="../articoli/comunita-energetiche-cer-guida.html"><div class="thumb t-energia ar-3-2 has-img"><img alt="Energia &amp; Rinnovabili" class="thumb-img" height="630" loading="lazy" src="../assets/covers/comunita-energetiche-cer-guida.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body">
-<span class="cat-mini">Energia &amp; Rinnovabili</span>
-<h3><a href="../articoli/comunita-energetiche-cer-guida.html">Comunità energetiche (CER): cosa sono, quanto si guadagna e come crearne una</a></h3>
-<p class="card-excerpt">Comunità energetiche rinnovabili (CER): cosa sono, quanto si guadagna con l'incentivo ventennale e come…</p>
-<div class="card-meta"><span>08/07/2026</span></div>
-</div>
-</article>
-<article class="card">
-<a href="../articoli/riscaldamento-a-pavimento-pro-contro.html"><div class="thumb t-energia ar-3-2 has-img"><img alt="Energia &amp; Rinnovabili" class="thumb-img" height="630" loading="lazy" src="../assets/covers/riscaldamento-a-pavimento-pro-contro.webp" width="1200"/><span class="thumb-label">Energia &amp; Rinnovabili</span></div></a>
-<div class="card-body">
-<span class="cat-mini">Energia &amp; Rinnovabili</span>
-<h3><a href="../articoli/riscaldamento-a-pavimento-pro-contro.html">Riscaldamento a pavimento: pro, contro, costi al mq e consumi reali</a></h3>
-<p class="card-excerpt">Riscaldamento a pavimento: pro, contro, costi al mq e consumi reali. Quando conviene il radiante e come…</p>
-<div class="card-meta"><span>06/07/2026</span></div>
-</div>
-</article>
-</div>
+<section class="cat-guide article-body">
+<h2>Valutare un intervento energetico per il 2027</h2>
+<p>Prima di confrontare prodotti, raccogli i dati della casa e definisci il servizio richiesto. Fotovoltaico, accumulo e riscaldamento rispondono a esigenze differenti: non esiste una combinazione obbligatoria né una percentuale di risparmio valida per ogni edificio. Separa consumi rilevati, previsioni e condizioni da verificare con il tecnico.</p>
+<h3>Se devi scegliere il riscaldamento</h3>
+<p>Parti dal <a href="../articoli/caldaia-condensazione-o-pompa-di-calore.html">confronto fra caldaia e pompa di calore</a>: chiarisce fabbisogno, costo variabile e ipotesi degli esempi. Poi usa la guida su <a href="../articoli/pompe-calore-confrontare-scop-mandata.html">SCOP e temperatura di mandata</a> per preparare le domande al professionista. Una prestazione dichiarata non descrive automaticamente il funzionamento nella tua casa.</p>
+<h3>Se stai valutando una batteria</h3>
+<p>La guida alle <a href="../articoli/top-5-batterie-accumulo-2026.html">batterie di accumulo: cinque criteri di scelta</a> distingue capacità utile, potenza, compatibilità e backup. Confronta proposte che svolgono lo stesso servizio e chiedi quali dati sostengano la simulazione. La sola capacità in kWh non dimostra quali apparecchi possano essere alimentati contemporaneamente.</p>
+<h3>Prima della richiesta di preventivo</h3>
+<p>Prepara bollette riferite a un periodo riconoscibile, informazioni sull'impianto esistente e cambiamenti d'uso già decisi. Chiedi che la proposta distingua componenti, opere comprese, esclusioni, assistenza e dipendenze del calendario. Se due offerte hanno perimetri diversi, chiarisci le differenze prima di confrontarne i totali.</p>
+<p>Le guide includono esempi illustrativi e schede di lavoro: servono a rendere leggibili le ipotesi, non a promettere risultati economici. Per eventuali incentivi relativi al 2027 verifica misura, fonte ufficiale e requisiti del singolo intervento. Conserva separati prezzo lordo e benefici ancora da confermare, così il confronto rimane utilizzabile anche se le condizioni cambiano.</p>
 </section>
-<section class="container" aria-label="Nuovo approfondimento"><h2>Nuovo approfondimento</h2><p><a href="/articoli/fotovoltaico-kw-kwh-confrontare-offerte.html">Fotovoltaico: kW, kWh e dati da confrontare nelle offerte</a></p><p>Leggi potenza, energia e ipotesi nelle offerte fotovoltaiche. Una tabella per confrontare configurazioni e stime senza confondere kW e kWh.</p></section><section class="container" data-new-guide="pompa-calore-unita-esterna-rumore-posizionamento" style="max-width:1100px;margin:2rem auto;padding:1.5rem;border:1px solid #d4dce1;border-radius:8px;background:#fff;color:#172c3b"><h2 style="color:#172c3b;font-size:1.5rem">Nuova guida pratica</h2><p><a style="color:#075969;text-decoration:underline;font-weight:700" href="/articoli/pompa-calore-unita-esterna-rumore-posizionamento.html">Pompa di calore e rumore: scegliere dove mettere l’unità esterna</a></p><p>Come preparare il sopralluogo per l’unità esterna della pompa di calore: dati acustici, finestre, aria, supporti e accesso alla manutenzione.</p></section></main>
+</div>
+</main>
 <div aria-label="Spazio pubblicitario" class="ad-slot ad-footer has-ad" data-ad-slot="footer-leaderboard" role="complementary"><span class="ad-tag">Pubblicità</span><a class="ad-link" href="https://www.ediliziaincloud.com/?utm_source=ilgiornaleedile&amp;utm_medium=banner&amp;utm_campaign=ediliziaincloud&amp;utm_content=footer-leaderboard" rel="sponsored noopener" target="_blank"><img alt="EdiliziaInCloud — il gestionale con AI per imprese edili: margini di cantiere, fatturazione e CRM. Prova gratuita di 31 giorni" decoding="async" height="180" loading="lazy" src="../assets/ads/eic-leaderboard.webp" width="1940"/></a></div>
-<footer class="site-footer"><div class="container">
+<footer class="site-footer">
+<div class="container">
 <div class="footer-grid">
 <div>
-<a class="f-logo" href="../index.html"><img alt="Il Giornale Edile" height="23" loading="lazy" src="../assets/logo.webp" width="240"/></a>
+<a class="f-logo" href="../index.html">Il Giornale Edile</a>
 <p class="f-desc">Il Giornale Edile è la testata online dedicata al mondo delle costruzioni: bonus fiscali, norme tecniche, materiali, tecnologie di cantiere e mercato immobiliare.</p>
 </div>
-<nav aria-label="Sezioni del sito"><h4>Sezioni</h4><ul>
-<li><a href="../categoria/bonus-fiscali.html">Bonus &amp; Fisco</a></li>
+<nav aria-label="Sezioni del sito">
+<h4>Sezioni</h4>
+<ul>
 <li><a href="../categoria/energia-rinnovabili.html">Energia &amp; Rinnovabili</a></li>
+<li><a href="../categoria/bonus-fiscali.html">Bonus &amp; Fisco</a></li>
 <li><a href="../categoria/normative-cantieri.html">Normative &amp; Cantieri</a></li>
 <li><a href="../categoria/materiali-tecnologie.html">Materiali &amp; Tecnologie</a></li>
 <li><a href="../categoria/mercato-immobiliare.html">Mercato &amp; Immobiliare</a></li>
 <li><a href="../categoria/serramenti-infissi.html">Serramenti &amp; Infissi</a></li>
-</ul></nav>
-<nav aria-label="Testata"><h4>Testata</h4><ul>
+</ul>
+</nav>
+<nav aria-label="Testata">
+<h4>Testata</h4>
+<ul>
 <li><a href="../chi-siamo.html">Chi siamo</a></li>
-<li><a href="../diventa-autore.html">Diventa autore</a></li><li><a href="../contatti.html">Contatti</a></li>
+<li><a href="../diventa-autore.html">Diventa autore</a></li>
+<li><a href="../contatti.html">Contatti</a></li>
 <li><a href="../pubblicita.html">Pubblicità</a></li>
 <li><a href="../feed.xml">Feed RSS</a></li>
 <li><a href="../sitemap.html">Mappa del sito</a></li>
-</ul></nav>
-<div><h4>Resta aggiornato</h4>
-<p class="f-desc">Bonus, scadenze e norme spiegate in 5 minuti, ogni settimana.</p>
+</ul>
+</nav>
+<div>
+<h4>Resta aggiornato</h4>
+<p class="f-desc">Iscriviti alla newsletter: bonus, scadenze e norme spiegate in 5 minuti, ogni settimana.</p>
 <a class="btn" href="../index.html#newsletter">Iscriviti gratis</a>
 </div>
 </div>
@@ -601,7 +729,8 @@
 <span class="f-legal">Editore: <strong>Domus Group S.r.l.</strong> · Sede legale: Via Aurelio Saffi 29, 20123 Milano · P.IVA 13132010961 · Capitale sociale € 20.000,00 · PEC: <a href="mailto:domusgroupsrl@legalmail.it">domusgroupsrl@legalmail.it</a></span>
 <span><a href="../privacy.html">Privacy</a> · <a href="../cookie-policy.html">Cookie</a> · <a href="../note-legali.html">Note legali</a></span>
 </div>
-</div></footer>
+</div>
+</footer>
 <script defer="" src="../js/main.js"></script>
 <script data-form-id="94427570-bfd2-4d37-8f8e-1fa601684813" defer="" src="../eic-lead.js"></script>
 </body>
