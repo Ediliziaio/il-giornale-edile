@@ -33,7 +33,7 @@
   <link rel="icon" type="image/svg+xml" href="../assets/favicon-sole.svg">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <meta name="theme-color" content="#0C2145">
+  <meta name="theme-color" content="#FFC629">
   <link rel="preload" href="/assets/fonts/encode-sans-latin-wdth-5.3.1.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../css/style.css">
   <!-- Structured data: NewsArticle -->
@@ -141,8 +141,11 @@
   <a class="skip-link" href="#contenuto">Salta al contenuto</a>
   <div class="reading-progress" aria-hidden="true"></div>
 
-  <div class="topbar">
+  <header class="masthead">
 <div class="container">
+<a aria-label="Il Giornale Edile - Home" class="logo" href="../index.html">Il Giornale Edile</a>
+<p class="mh-tagline">Fotovoltaico, accumulo e comunità energetiche</p>
+<div class="topbar">
 <span class="tb-date" data-tb-date=""></span>
 <nav aria-label="Link utili" class="tb-links">
 <a href="../chi-siamo.html">Chi siamo</a>
@@ -152,11 +155,6 @@
 <a href="../feed.xml">RSS</a>
 </nav>
 </div>
-</div>
-<header class="masthead">
-<div class="container">
-<a aria-label="Il Giornale Edile - Home" class="logo" href="../index.html">Il Giornale Edile</a>
-<p class="mh-tagline">Fotovoltaico, accumulo e comunità energetiche</p>
 <div class="mh-right">
 <a class="btn" href="../index.html#newsletter">Iscriviti gratis</a>
 <a class="lente" href="../cerca.html" aria-label="Cerca nel sito"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a>
@@ -181,7 +179,7 @@
 </nav>
 <main id="contenuto">
     <!-- Intestazione articolo -->
-    <article itemscope itemtype="https://schema.org/NewsArticle">
+    <article itemscope itemtype="https://schema.org/NewsArticle" class="ap-testo">
       <header class="article-head container">
         <nav class="breadcrumbs" aria-label="Percorso di navigazione">
           <a href="../index.html">Home</a><span class="sep">›</span>
@@ -233,7 +231,7 @@
 <p>Prepara una scheda per ciascuna apertura, indicando ambiente, orientamento conosciuto, presenza di balconi, aggetti, edifici vicini e schermature. Aggiungi fotografie che rendano riconoscibili questi elementi. Non serve sostituire il lavoro del tecnico: serve fornire un contesto chiaro alle persone che devono formulare la proposta. Due finestre della stessa dimensione possono trovarsi in condizioni differenti e richiedere valutazioni distinte.</p>
 <p>Annota quando il disagio si manifesta e come viene utilizzata la stanza. L&#x27;abbagliamento durante il lavoro, il calore percepito nel pomeriggio e la sensazione di superficie fredda sono osservazioni diverse. Descriverle permette di discutere gli obiettivi senza attribuire immediatamente una causa al vetro esistente. Evita anche di usare una sola fotografia come prova di un comportamento stagionale: conserva date, orari e condizioni osservate quando sono pertinenti.</p>
 <p>Le schermature fanno parte della discussione. Specifica quali esistano, come vengano usate e se l&#x27;intervento le modifichi. Chiedi che il confronto fra vetrate mantenga visibile questa relazione. Una proposta che presuppone un certo uso degli oscuranti non va letta come una prestazione indipendente dalle condizioni dichiarate. Se il progetto comprende modifiche a tende, frangisole o tapparelle, rendile riconoscibili fra le varianti e le lavorazioni incluse.</p>
-<h2 id="considerare-la-luce-e-l-aspetto-prima-dell-ordine">Considerare la luce e l&#x27;aspetto prima dell&#x27;ordine</h2>
+<!-- impagina:fra --><aside class="fra" aria-label="Leggi anche"><p class="fra-nome">Leggi anche</p><article class="card tessera ritaglio cielo"><a class="foto" href="../articoli/sostituzione-infissi-condominio-iter.html" tabindex="-1"><img src="/assets/ritagli/sostituzione-infissi-condominio-iter.webp" alt="Facciata di un condominio italiano con finestre in fase di sostituzione e ponteggio" width="588" height="630" loading="lazy" decoding="async"></a><div class="card-body"><p class="titolo"><a href="../articoli/sostituzione-infissi-condominio-iter.html">Sostituire gli infissi in condominio: iter, delibere e regole del 2026</a></p><div class="card-meta"><span class="cat-mini">Infissi</span><span>29 luglio</span></div></div></article></aside><!-- /impagina:fra --><h2 id="considerare-la-luce-e-l-aspetto-prima-dell-ordine">Considerare la luce e l&#x27;aspetto prima dell&#x27;ordine</h2>
 <p>Un campione può aiutare a comprendere colore, riflessi e aspetto della vetrata, ma non riproduce da solo l&#x27;esperienza di una grande superficie installata. Chiedi che il campione sia identificato e che venga spiegato a quale prodotto si riferisca. Osservalo in condizioni diverse quando possibile, evitando di confrontare due campioni in ambienti con illuminazione differente e di attribuire al materiale ciò che dipende dalla presentazione.</p>
 <p>Per aperture vicine, valuta come appariranno insieme le composizioni proposte. Se una facciata comprende finestre di tipologie diverse, fai chiarire quali differenze visive siano possibili e quali scelte siano state previste nel progetto. Non richiedere una promessa generica di invisibilità del trattamento: chiedi quali caratteristiche del prodotto e quali condizioni di osservazione debbano essere considerate nel confronto, conservando i riferimenti dei campioni esaminati.</p>
 <p>La luce naturale va discussa anche dal punto di vista dell&#x27;uso. Profondità della stanza, superfici interne, ostacoli esterni e distribuzione dell&#x27;apertura possono incidere sull&#x27;esperienza degli ambienti. Un valore luminoso della sola vetrata non descrive tutto il risultato. Se il tema è decisivo per il progetto, chiedi una valutazione adeguata invece di scegliere sulla base di un confronto rapido fra due percentuali non contestualizzate.</p>
@@ -260,8 +258,16 @@
 <p>Prepara infine una piccola lista dei riferimenti che dovranno restare disponibili anche dopo la chiusura dei lavori: posizione dell&#x27;apertura, nome del sistema, composizione confermata, scheda utilizzata e contatto dell&#x27;assistenza. Se il documento consegnato contiene più prodotti, evidenzia quello pertinente senza alterarne il contenuto originale. Quando si presenta un dubbio, questa raccolta permette di formulare una domanda precisa e di evitare risposte riferite a una configurazione soltanto simile. È un controllo semplice, ma riduce il rischio di cercare informazioni da fotografie di etichette incomprensibili o da preventivi preliminari che non descrivono più la fornitura effettiva.</p><h2 id="scheda-scaricabile">Scheda per confrontare le proposte di vetro</h2><p>La tabella separa composizione, dati del vetro e dati della finestra completa. Usala per chiedere chiarimenti sui documenti dei fornitori, mantenendo visibili le condizioni cui ogni dato si riferisce. La scheda non sceglie automaticamente il prodotto: raccoglie le informazioni da valutare con il referente tecnico in relazione a sole, luce, sicurezza e uso del locale.</p><p><a href="/assets/risorse/scheda-confronto-vetri.csv" download>Scarica la scheda CSV compilabile</a>. Il file si apre in un foglio di calcolo; conserva le intestazioni e aggiungi i riferimenti dei documenti ricevuti.</p></div><section aria-labelledby="faq"><h2 id="faq">Domande frequenti</h2><h3>Basso emissivo e selettivo sono sempre alternative?</h3><p>No. I termini descrivono aspetti che possono essere combinati nella configurazione della vetrata. Per scegliere servono composizione e dati dichiarati, collegati alle esigenze dell&#x27;ambiente. Il nome commerciale, da solo, non permette di valutare luce, controllo solare e comportamento termico della soluzione proposta.</p><h3>Un valore Ug più basso descrive tutta la finestra?</h3><p>No. Ug riguarda la parte vetrata, mentre Uw si riferisce alla finestra completa. Chiedi a quale configurazione corrisponda ciascun dato e confronta elementi omogenei. Non attribuire automaticamente alla finestra il valore favorevole mostrato per una delle sue componenti.</p><h3>Posso sostituire soltanto il vetro?</h3><p>La possibilità va verificata sul serramento esistente, considerando sistema, dimensioni, componenti e condizioni del collegamento alla parete. Richiedi un sopralluogo e una proposta che distingua ciò che viene sostituito da ciò che rimane. L&#x27;età del telaio, da sola, non risolve questa valutazione.</p></section></div>
 
         <!-- Sidebar articolo -->
-        <aside class="sidebar">
-          <div class="ad-slot ad-halfpage has-ad" data-ad-slot="sidebar-halfpage" role="complementary" aria-label="Spazio pubblicitario"><span class="ad-tag">Pubblicità</span><a class="ad-link" href="https://www.ediliziaincloud.com/?utm_source=ilgiornaleedile&utm_medium=banner&utm_campaign=ediliziaincloud&utm_content=sidebar-halfpage" target="_blank" rel="sponsored noopener"><img src="../assets/ads/eic-halfpage.webp" alt="EdiliziaInCloud — il gestionale con AI per imprese edili: margini di cantiere, fatturazione e CRM. Prova gratuita di 31 giorni" width="300" height="600" loading="lazy" decoding="async"></a></div>
+        <aside class="sidebar"><!-- impagina:lato --><section class="widget altri" aria-label="Ultimi articoli">
+<p class="w-title">Ultimi articoli</p>
+<ul class="rank-list">
+<li><a class="foto" href="../articoli/fotovoltaico-capannone-neve-produzione-monitoraggio.html" tabindex="-1"><img src="/editorial-assets/fotovoltaico-capannone-neve-produzione-monitoraggio.webp" alt="Copertura di un capannone con pannelli fotovoltaici in parte coperti di neve." width="1200" height="630" loading="lazy" decoding="async"></a><a href="../articoli/fotovoltaico-capannone-neve-produzione-monitoraggio.html">Fotovoltaico sul capannone: quando la neve spiega una produzione quasi nulla?</a><span class="rl-cat">22 dicembre</span></li>
+<li><a href="../articoli/fotovoltaico-capannone-picco-prelievo-prima-dopo.html">Fotovoltaico sul capannone: come confrontare il picco di prelievo prima e dopo</a><span class="rl-cat">22 dicembre</span></li>
+<li><a href="../articoli/fotovoltaico-monitoraggio-dati-produzione-mancanti.html">Fotovoltaico sul capannone: cosa fare se mancano i dati di produzione</a><span class="rl-cat">21 dicembre</span></li>
+<li><a href="../articoli/fotovoltaico-energia-reattiva-bolletta-capannone.html">Fotovoltaico sul capannone: perché resta l’energia reattiva in bolletta?</a><span class="rl-cat">21 dicembre</span></li>
+<li><a href="../articoli/fotovoltaico-capannone-limite-immissione-giorni-chiusura.html">Fotovoltaico sul capannone con limite di immissione: quanto pesa quando l’azienda è chiusa?</a><span class="rl-cat">20 dicembre</span></li>
+</ul>
+</section><!-- /impagina:lato -->          <div class="ad-slot ad-halfpage has-ad" data-ad-slot="sidebar-halfpage" role="complementary" aria-label="Spazio pubblicitario"><span class="ad-tag">Pubblicità</span><a class="ad-link" href="https://www.ediliziaincloud.com/?utm_source=ilgiornaleedile&utm_medium=banner&utm_campaign=ediliziaincloud&utm_content=sidebar-halfpage" target="_blank" rel="sponsored noopener"><img src="../assets/ads/eic-halfpage.webp" alt="EdiliziaInCloud — il gestionale con AI per imprese edili: margini di cantiere, fatturazione e CRM. Prova gratuita di 31 giorni" width="300" height="600" loading="lazy" decoding="async"></a></div>
 
           <section class="widget" aria-labelledby="piu-letti">
             <h3 class="w-title" id="piu-letti">Guide da consultare</h3>
@@ -273,8 +279,8 @@
               <li><div><a href="cappotto-termico-materiali-confronto.html">Cappotto termico: EPS, lana di roccia o sughero?</a><span class="rl-cat">Materiali</span></div></li>
             </ul>
           </section>
-
-          <section class="widget newsletter" aria-labelledby="nl-art">
+<div class="segue">
+<section class="widget newsletter" aria-labelledby="nl-art">
             <h3 class="w-title" id="nl-art">Newsletter del cantiere</h3>
             <p>Bonus, norme e mercato dell'edilizia: ogni settimana nella tua email.</p>
             <form action="#" method="post" data-eic="newsletter">
@@ -284,57 +290,69 @@
             </form>
             <small>Iscrivendoti accetti la nostra informativa privacy. Nessuno spam, solo edilizia.</small>
           </section>
-
-          <div class="ad-slot ad-rect has-ad" data-ad-slot="sidebar-rect" role="complementary" aria-label="Spazio pubblicitario"><span class="ad-tag">Pubblicità</span><a class="ad-link" href="https://www.ediliziaincloud.com/?utm_source=ilgiornaleedile&utm_medium=banner&utm_campaign=ediliziaincloud&utm_content=sidebar-rect" target="_blank" rel="sponsored noopener"><img src="../assets/ads/eic-square.webp" alt="EdiliziaInCloud — il gestionale con AI per imprese edili: margini di cantiere, fatturazione e CRM. Prova gratuita di 31 giorni" width="600" height="500" loading="lazy" decoding="async"></a></div>
-        <!-- impagina:lato --><section class="widget altri" aria-label="Altri articoli della sezione">
-<p class="w-title"><a href="../categoria/serramenti-infissi.html">Serramenti &amp; Infissi</a></p>
-<ul class="rank-list">
-<li><a href="../articoli/apertura-finestre-ingombri-arredi-disegni.html">Apertura delle finestre: confrontare ingombri, arredi e disegni prima dell’ordine</a><span class="rl-cat">16 nov 2026</span></li>
-<li><a href="../articoli/sostituzione-infissi-condominio-iter.html">Sostituire gli infissi in condominio: iter, delibere e regole del 2026</a><span class="rl-cat">29 lug 2026</span></li>
-<li><a href="../articoli/posa-in-opera-infissi-guida.html">Posa in opera certificata degli infissi: perché vale quanto il serramento</a><span class="rl-cat">23 lug 2026</span></li>
-</ul>
-</section><!-- /impagina:lato -->
+</div>
+<div class="ad-slot ad-rect has-ad" data-ad-slot="sidebar-rect" role="complementary" aria-label="Spazio pubblicitario"><span class="ad-tag">Pubblicità</span><a class="ad-link" href="https://www.ediliziaincloud.com/?utm_source=ilgiornaleedile&utm_medium=banner&utm_campaign=ediliziaincloud&utm_content=sidebar-rect" target="_blank" rel="sponsored noopener"><img src="../assets/ads/eic-square.webp" alt="EdiliziaInCloud — il gestionale con AI per imprese edili: margini di cantiere, fatturazione e CRM. Prova gratuita di 31 giorni" width="600" height="500" loading="lazy" decoding="async"></a></div>
 </aside>
       </div>
 
       <!-- Articoli correlati -->
       <section class="related container" aria-labelledby="correlati">
         <h2 id="correlati">Leggi anche</h2>
-        <div class="card-grid">
-<article class="card s-3">
+        <div class="card-grid tre">
+<article class="card medio ritaglio">
+<a class="foto" href="posa-in-opera-infissi-guida.html" tabindex="-1"><img src="/assets/ritagli/posa-in-opera-infissi-guida.webp" alt="Serramentista durante la posa in opera di una finestra con livella e nastro autoespandente" width="432" height="630" loading="lazy" decoding="async"></a>
 <div class="card-body">
-<span class="cat-mini">Infissi</span>
-<h3><a href="infissi-pvc-alluminio-legno-confronto.html">Infissi in PVC, alluminio o legno: il confronto definitivo</a></h3>
-<p class="card-excerpt">Prestazioni, costi e durata dei tre materiali: quale scegliere per la propria casa.</p>
-<div class="card-meta"><span>19 lug 2026</span><span>8 min</span></div>
-</div>
-</article>
-<article class="card s-3">
-<div class="card-body">
-<span class="cat-mini">Infissi</span>
 <h3><a href="posa-in-opera-infissi-guida.html">Posa in opera certificata degli infissi: la guida</a></h3>
 <p class="card-excerpt">Perché l'installazione vale quanto il serramento: fasi, materiali e costi.</p>
-<div class="card-meta"><span>23 lug 2026</span><span>12 min</span></div>
+<div class="card-meta"><span class="cat-mini">Infissi</span><span>23 luglio</span></div>
+</div>
+</article><!-- impagina:altri --><article class="card medio">
+<a class="foto" href="../articoli/garanzia-moduli-fotovoltaici-capannone-prodotto-prestazioni.html" tabindex="-1"><img src="/editorial-assets/garanzia-moduli-fotovoltaici-capannone-prodotto-prestazioni.webp" alt="Un modulo fotovoltaico su un banco di ispezione in un capannone industriale, con documenti accanto." width="1200" height="630" loading="lazy" decoding="async"></a>
+<div class="card-body">
+<h3><a href="../articoli/garanzia-moduli-fotovoltaici-capannone-prodotto-prestazioni.html">Garanzia dei moduli fotovoltaici sul capannone: prodotto e prestazioni non sono la stessa cosa</a></h3>
+<p class="card-excerpt">Garanzia prodotto e potenza dei pannelli fotovoltaici: confronta condizioni, soglie, decorrenza e rimedi prima di acquistare i moduli per il capannone.</p>
+<div class="card-meta"><span class="cat-mini">Fotovoltaico</span><span>24 dicembre</span></div>
 </div>
 </article>
-<article class="card s-3">
+<article class="card medio">
+<a class="foto" href="../articoli/fotovoltaico-confronto-sezioni-potenza-diversa-kwh-kwp.html" tabindex="-1"><img src="/editorial-assets/fotovoltaico-confronto-sezioni-potenza-diversa-kwh-kwp.webp" alt="Due gruppi di pannelli fotovoltaici con diversa estensione sul tetto di un capannone, separati da un lucernario." width="1200" height="630" loading="lazy" decoding="async"></a>
 <div class="card-body">
-<span class="cat-mini">Infissi</span>
+<h3><a href="../articoli/fotovoltaico-confronto-sezioni-potenza-diversa-kwh-kwp.html">Fotovoltaico: come confrontare due sezioni dell’impianto con potenza diversa</a></h3>
+<p class="card-excerpt">Confronta due sezioni fotovoltaiche di diversa potenza mediante kWh/kWp, intervalli omogenei e condizioni solari. Esempio pratico per il capannone.</p>
+<div class="card-meta"><span class="cat-mini">Fotovoltaico</span><span>23 dicembre</span></div>
+</div>
+</article><!-- /impagina:altri -->
+</div>
+<div class="card-grid brevi n4">
+<article class="card breve senza-foto">
+<div class="card-body">
+<h3><a href="infissi-pvc-alluminio-legno-confronto.html">Infissi in PVC, alluminio o legno: il confronto definitivo</a></h3>
+<p class="card-excerpt">Prestazioni, costi e durata dei tre materiali: quale scegliere per la propria casa.</p>
+<div class="card-meta"><span class="cat-mini">Infissi</span><span>19 lug 2026</span></div>
+</div>
+</article>
+<article class="card breve senza-foto">
+<div class="card-body">
 <h3><a href="top-5-produttori-serramenti.html">I 5 migliori produttori di serramenti in Italia</a></h3>
 <p class="card-excerpt">Qualità, reti di vendita e garanzie: chi sono i marchi di riferimento.</p>
-<div class="card-meta"><span>11 lug 2026</span><span>7 min</span></div>
+<div class="card-meta"><span class="cat-mini">Infissi</span><span>11 lug 2026</span></div>
 </div>
 </article>
-<article class="card s-3">
+<article class="card breve senza-foto">
 <div class="card-body">
-<span class="cat-mini">Bonus e fisco</span>
 <h3><a href="ecobonus-65-guida.html">Ecobonus: come funziona, interventi ammessi e requisiti</a></h3>
 <p class="card-excerpt">La detrazione per l'efficienza energetica con gli adempimenti ENEA.</p>
-<div class="card-meta"><span>15 lug 2026</span><span>8 min</span></div>
+<div class="card-meta"><span class="cat-mini">Bonus e fisco</span><span>15 luglio</span></div>
 </div>
-</article>
+</article><!-- impagina:altri --><article class="card breve senza-foto">
+<div class="card-body">
+<h3><a href="../articoli/fotovoltaico-capannone-consumi-notturni.html">Fotovoltaico sul capannone: quanto consuma l’azienda di notte?</a></h3>
+<p class="card-excerpt">Come misurare i consumi notturni di un capannone con fotovoltaico: curva di carico, carichi fuori turno e distinzione tra prelievo e fabbisogno.</p>
+<div class="card-meta"><span class="cat-mini">Fotovoltaico</span><span>23 dicembre</span></div>
 </div>
-      </section>
+</article><!-- /impagina:altri -->
+</div>
+</section>
     </article>
   <section class="container" aria-label="Approfondimento correlato"><h2>Aperture, disegni e arredi</h2><p>Completa il confronto del vetro con le domande sulla configurazione della finestra.</p><p><a href="/articoli/apertura-finestre-ingombri-arredi-disegni.html">Apertura delle finestre: ingombri, arredi e disegni</a></p></section></main>
 

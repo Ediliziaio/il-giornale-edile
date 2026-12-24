@@ -147,9 +147,10 @@ for (const hub of config.hubs) {
 }
 const archive = byPath.get(config.archive);
 if (!archive) throw new Error('Missing HTML editorial archive');
+const sponsorizzato = a => /<\w+\b[^>]*class="kicker"[^>]*>\s*Contenuto sponsorizzato/.test(byPath.get(a.path).html);
 const archiveContent = config.hubs.map(h => {
   const members = ordered(articles.filter(a => a.hub.path === h.path));
-  return `<section aria-labelledby="indice-${esc(h.path.replace(/[^a-z0-9]+/g, '-'))}">\n<h2 id="indice-${esc(h.path.replace(/[^a-z0-9]+/g, '-'))}">${anchor(h.path)}</h2>\n<p>${esc(h.archiveDescription)}</p>\n<ul>\n${members.map(a => `<li>${anchor(a.path)}</li>`).join('\n')}\n</ul>\n</section>`;
+  return `<section aria-labelledby="indice-${esc(h.path.replace(/[^a-z0-9]+/g, '-'))}">\n<h2 id="indice-${esc(h.path.replace(/[^a-z0-9]+/g, '-'))}">${anchor(h.path)}</h2>\n<p>${esc(h.archiveDescription)}</p>\n<ul>\n${members.map(a => `<li>${anchor(a.path)}${sponsorizzato(a) ? ' <span class="cat-mini">Contenuto sponsorizzato</span>' : ''}</li>`).join('\n')}\n</ul>\n</section>`;
 }).join('\n');
 let archiveHTML = archive.html;
 if (config.kind === 'cardine') {

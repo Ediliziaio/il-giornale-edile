@@ -17,44 +17,53 @@
 
   // Tabelle larghe: scorrono da sole, anche da tastiera, senza allargare la pagina
   [].forEach.call(document.querySelectorAll(".article-body table:not(.cmp):not(.cmp-table), .seo-guide table"), function (t) {
-    if (t.closest(".overflow-x-auto, .table-wrap, .tabella-scorre")) return;
+    if (t.closest(".tabella-scorre")) return;
     var giro = document.createElement("div"), testa = t.querySelector("caption, th");
     giro.className = "tabella-scorre";
     t.parentNode.insertBefore(giro, t);
     giro.appendChild(t);
+    // Sul telefono una tabella con tre o più colonne si legge a schede: ogni
+    // cella porta il nome della sua colonna.
+    var nomi = [].map.call(t.querySelectorAll("thead tr:first-child > *"), function (c) { return c.textContent.trim(); });
+    if (nomi.length > 2 && !t.querySelector("[colspan], [rowspan]")) {
+      giro.classList.add("a-schede");
+      [].forEach.call(t.querySelectorAll("tbody tr"), function (r) {
+        [].forEach.call(r.children, function (c, i) { if (i && nomi[i]) c.setAttribute("data-voce", nomi[i]); });
+      });
+    }
     if (giro.scrollWidth <= giro.clientWidth) return;
     giro.tabIndex = 0;
     giro.setAttribute("role", "region");
     giro.setAttribute("aria-label", "Tabella: " + (testa ? testa.textContent.trim() : "dati"));
   });
 
-  // Indice dell'articolo nella colonna di sinistra, con la curva del giorno
-  // che si riempie leggendo. Senza JavaScript l'articolo si legge lo stesso.
+  // Indice dell'articolo nella colonna di sinistra. Senza JavaScript l'articolo
+  // si legge lo stesso.
   var corpo = document.querySelector(".seo-guide > [data-editorial-body], .article-layout > .article-body");
-  var curva = null, voci = [];
+  var voci = [];
   if (corpo) {
-    var titoli = [].filter.call(corpo.querySelectorAll("h2"), function (h) { return !h.closest("aside, nav, .key-takeaways, .toc"); });
+    var titoli = [].filter.call(corpo.querySelectorAll("h2"), function (h) { return !h.closest("aside, nav, .key-takeaways, .toc, .answer-box"); });
     if (titoli.length > 2) {
       var nav = document.createElement("nav");
       nav.className = "indice";
       nav.setAttribute("aria-label", "Sommario dell’articolo");
-      nav.innerHTML = '<span class="curva" aria-hidden="true"></span><div class="linea"></div><p>In questo articolo</p><ol></ol>';
+      nav.innerHTML = '<div><p>In questo articolo</p><ol></ol></div>';
+      var elenco = nav.querySelector("ol");
       titoli.forEach(function (h, i) {
         if (!h.id) h.id = "parte-" + (i + 1);
         var li = document.createElement("li"), a = document.createElement("a");
         a.href = "#" + h.id; a.textContent = h.textContent;
-        li.appendChild(a); nav.lastChild.appendChild(li);
+        li.appendChild(a); elenco.appendChild(li);
         voci.push({ titolo: h, link: a });
       });
       corpo.parentNode.insertBefore(nav, corpo);
-      curva = nav.firstChild;
       document.documentElement.classList.add("con-indice");
     }
   }
 
   // Avanzamento della lettura
   var progress = document.querySelector(".reading-progress");
-  if (progress || curva) {
+  if (progress || voci.length) {
     var attesa = false;
     var aggiorna = function () {
       attesa = false;
@@ -63,7 +72,6 @@
       var letto = r ? (window.innerHeight * 0.6 - r.top) / r.height : window.scrollY / Math.max(1, doc.scrollHeight - window.innerHeight);
       var pct = Math.max(0, Math.min(1, letto)) * 100;
       if (progress) progress.style.width = pct + "%";
-      if (curva) curva.style.setProperty("--ora", pct.toFixed(1) + "%");
       var qui = -1;
       voci.forEach(function (v, i) { if (v.titolo.getBoundingClientRect().top < 160) qui = i; });
       voci.forEach(function (v, i) { v.link.classList.toggle("qui", i === qui); });
